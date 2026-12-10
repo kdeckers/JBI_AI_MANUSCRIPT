@@ -1,0 +1,17 @@
+FIGURE LEGENDS / ALT TEXT — EDIT FOR FINAL MANUSCRIPT
+Figure 1. Exact domain/item-level agreement between each LLM and the human reviewer, with 95% article-cluster bootstrap CIs. QUADAS-2: 16 studies; JBI: 14 reports.
+Alt text: Two panels compare four language models by percentage agreement with a human; vertical whiskers represent confidence intervals.
+Figure 2. Observed agreement by QUADAS-2 domain and JBI checklist item. Descriptive exploratory estimates; small n per item.
+Alt text: Dot plots show percentage agreement for each checklist component and model.
+Figure 3. Pairwise mean article-level agreement differences, with 95% article-cluster bootstrap confidence intervals; see Excel Table 3 for Holm-adjusted exact permutation p-values.
+Alt text: Six comparisons per checklist, with point estimates and intervals surrounding a zero-difference reference.
+Figure 4. QUADAS-2 confusion matrices (human columns versus LLM rows), including concordant and discordant categorical judgments.
+Alt text: Four three-by-three heatmaps compare Low, High and Unclear ratings.
+Figure 5. JBI confusion matrices (human columns versus LLM rows), including Not applicable ratings.
+Alt text: Four four-by-four heatmaps compare Yes, No, Unclear and Not applicable ratings.
+SOURCE: Bioinformatics author instructions: https://academic.oup.com/bioinformatics/pages/author-guidelines
+SOURCE: BMJ Author Hub: https://authors.bmj.com/writing-and-formatting/formatting-your-paper/
+CHECK: Journal-specific manuscript type, figure embedding, LLM-use declaration, accessibility and data availability requirements before submission.
+CAUTION: Exact permutation tests require article-level label exchangeability under null; non-significance cannot establish equivalence.
+CAUTION: JBI had 14 rather than 13 unique reports in supplied source workbook.
+CAUTION: Percentile bootstrap may be unstable for small n and rarely observed classes; report raw counts and valid draw counts.

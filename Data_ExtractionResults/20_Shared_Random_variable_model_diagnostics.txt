@@ -1,0 +1,46 @@
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: correct ~ ai_platform * literature + (1 | article_id) + (1 |      variable_id)
+   Data: df
+Control: lme4::glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+   1017.9    1072.9    -499.0     997.9      1790 
+
+Scaled residuals: 
+     Min       1Q   Median       3Q      Max 
+-18.8537   0.0426   0.1115   0.3539   1.5183 
+
+Random effects:
+ Groups      Name        Variance Std.Dev.
+ article_id  (Intercept) 0.2694   0.519   
+ variable_id (Intercept) 5.6186   2.370   
+Number of obs: 1800, groups:  article_id, 30; variable_id, 15
+
+Fixed effects:
+                                Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                       3.3949     0.6991   4.856 1.20e-06 ***
+ai_platformGPT                    0.4222     0.3218   1.312  0.18947    
+ai_platformGemini                -0.7718     0.2853  -2.705  0.00682 ** 
+ai_platformClaude                 2.6734     0.6190   4.319 1.57e-05 ***
+literatureCRD                    -0.8326     0.3494  -2.383  0.01718 *  
+ai_platformGPT:literatureCRD      1.0289     0.4664   2.206  0.02739 *  
+ai_platformGemini:literatureCRD   0.7321     0.3979   1.840  0.06575 .  
+ai_platformClaude:literatureCRD  -1.2975     0.7015  -1.850  0.06437 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) a_pGPT a_pltG a_pltC ltrCRD a_GPT: a_G:CR
+a_pltfrmGPT -0.200                                          
+a_pltfrmGmn -0.245  0.499                                   
+a_pltfrmCld -0.098  0.233  0.255                            
+literatrCRD -0.271  0.406  0.470  0.206                     
+a_plGPT:CRD  0.149 -0.688 -0.349 -0.157 -0.521              
+a_pltfG:CRD  0.175 -0.358 -0.717 -0.183 -0.615  0.458       
+a_pltfC:CRD  0.094 -0.205 -0.228 -0.880 -0.342  0.260  0.302
+
+SINGULAR FIT:
+[1] FALSE
+
+Adjusted contrast interpretations use model-specific baselines.

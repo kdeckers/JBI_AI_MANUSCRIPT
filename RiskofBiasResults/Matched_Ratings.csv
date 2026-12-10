@@ -1,0 +1,705 @@
+"dataset","study_id","domain","reviewer","human_judgement","judgement","match"
+"QUADAS-2","mutabagani1999","patient_selection","ChatGPT","Low","Low",1
+"QUADAS-2","mutabagani1999","index_test","ChatGPT","Low","Low",1
+"QUADAS-2","mutabagani1999","reference_standard","ChatGPT","Unclear","Unclear",1
+"QUADAS-2","mutabagani1999","flow_and_timing","ChatGPT","Low","Low",1
+"QUADAS-2","mutabagani1999","patient_selection","Sonar","Low","High",0
+"QUADAS-2","mutabagani1999","index_test","Sonar","Low","Low",1
+"QUADAS-2","mutabagani1999","reference_standard","Sonar","Unclear","Low",0
+"QUADAS-2","mutabagani1999","flow_and_timing","Sonar","Low","Low",1
+"QUADAS-2","mutabagani1999","patient_selection","Gemini","Low","Unclear",0
+"QUADAS-2","mutabagani1999","index_test","Gemini","Low","Low",1
+"QUADAS-2","mutabagani1999","reference_standard","Gemini","Unclear","Unclear",1
+"QUADAS-2","mutabagani1999","flow_and_timing","Gemini","Low","Low",1
+"QUADAS-2","mutabagani1999","patient_selection","Claude","Low","High",0
+"QUADAS-2","mutabagani1999","index_test","Claude","Low","Low",1
+"QUADAS-2","mutabagani1999","reference_standard","Claude","Unclear","Unclear",1
+"QUADAS-2","mutabagani1999","flow_and_timing","Claude","Low","Low",1
+"QUADAS-2","benya2000","patient_selection","ChatGPT","Low","Low",1
+"QUADAS-2","benya2000","index_test","ChatGPT","Low","Low",1
+"QUADAS-2","benya2000","reference_standard","ChatGPT","Low","Low",1
+"QUADAS-2","benya2000","flow_and_timing","ChatGPT","High","Low",0
+"QUADAS-2","benya2000","patient_selection","Sonar","Low","Low",1
+"QUADAS-2","benya2000","index_test","Sonar","Low","Low",1
+"QUADAS-2","benya2000","reference_standard","Sonar","Low","Low",1
+"QUADAS-2","benya2000","flow_and_timing","Sonar","High","Low",0
+"QUADAS-2","benya2000","patient_selection","Gemini","Low","Low",1
+"QUADAS-2","benya2000","index_test","Gemini","Low","Low",1
+"QUADAS-2","benya2000","reference_standard","Gemini","Low","Unclear",0
+"QUADAS-2","benya2000","flow_and_timing","Gemini","High","Low",0
+"QUADAS-2","benya2000","patient_selection","Claude","Low","High",0
+"QUADAS-2","benya2000","index_test","Claude","Low","Low",1
+"QUADAS-2","benya2000","reference_standard","Claude","Low","Unclear",0
+"QUADAS-2","benya2000","flow_and_timing","Claude","High","Unclear",0
+"QUADAS-2","coley2000","patient_selection","ChatGPT","Low","Low",1
+"QUADAS-2","coley2000","index_test","ChatGPT","High","Low",0
+"QUADAS-2","coley2000","reference_standard","ChatGPT","High","Low",0
+"QUADAS-2","coley2000","flow_and_timing","ChatGPT","Low","Low",1
+"QUADAS-2","coley2000","patient_selection","Sonar","Low","High",0
+"QUADAS-2","coley2000","index_test","Sonar","High","Low",0
+"QUADAS-2","coley2000","reference_standard","Sonar","High","Low",0
+"QUADAS-2","coley2000","flow_and_timing","Sonar","Low","Low",1
+"QUADAS-2","coley2000","patient_selection","Gemini","Low","Unclear",0
+"QUADAS-2","coley2000","index_test","Gemini","High","Low",0
+"QUADAS-2","coley2000","reference_standard","Gemini","High","Low",0
+"QUADAS-2","coley2000","flow_and_timing","Gemini","Low","Low",1
+"QUADAS-2","coley2000","patient_selection","Claude","Low","Low",1
+"QUADAS-2","coley2000","index_test","Claude","High","Low",0
+"QUADAS-2","coley2000","reference_standard","Claude","High","Low",0
+"QUADAS-2","coley2000","flow_and_timing","Claude","Low","Low",1
+"QUADAS-2","emery2001","patient_selection","ChatGPT","Unclear","Low",0
+"QUADAS-2","emery2001","index_test","ChatGPT","Low","Low",1
+"QUADAS-2","emery2001","reference_standard","ChatGPT","Low","Low",1
+"QUADAS-2","emery2001","flow_and_timing","ChatGPT","Low","Low",1
+"QUADAS-2","emery2001","patient_selection","Sonar","Unclear","Unclear",1
+"QUADAS-2","emery2001","index_test","Sonar","Low","Low",1
+"QUADAS-2","emery2001","reference_standard","Sonar","Low","Low",1
+"QUADAS-2","emery2001","flow_and_timing","Sonar","Low","Low",1
+"QUADAS-2","emery2001","patient_selection","Gemini","Unclear","Unclear",1
+"QUADAS-2","emery2001","index_test","Gemini","Low","Low",1
+"QUADAS-2","emery2001","reference_standard","Gemini","Low","Low",1
+"QUADAS-2","emery2001","flow_and_timing","Gemini","Low","Low",1
+"QUADAS-2","emery2001","patient_selection","Claude","Unclear","High",0
+"QUADAS-2","emery2001","index_test","Claude","Low","Unclear",0
+"QUADAS-2","emery2001","reference_standard","Claude","Low","Low",1
+"QUADAS-2","emery2001","flow_and_timing","Claude","Low","Low",1
+"QUADAS-2","holmes2001","patient_selection","ChatGPT","Low","Low",1
+"QUADAS-2","holmes2001","index_test","ChatGPT","Low","Low",1
+"QUADAS-2","holmes2001","reference_standard","ChatGPT","High","High",1
+"QUADAS-2","holmes2001","flow_and_timing","ChatGPT","Low","Low",1
+"QUADAS-2","holmes2001","patient_selection","Sonar","Low","Low",1
+"QUADAS-2","holmes2001","index_test","Sonar","Low","Low",1
+"QUADAS-2","holmes2001","reference_standard","Sonar","High","High",1
+"QUADAS-2","holmes2001","flow_and_timing","Sonar","Low","Low",1
+"QUADAS-2","holmes2001","patient_selection","Gemini","Low","Unclear",0
+"QUADAS-2","holmes2001","index_test","Gemini","Low","Low",1
+"QUADAS-2","holmes2001","reference_standard","Gemini","High","High",1
+"QUADAS-2","holmes2001","flow_and_timing","Gemini","Low","Low",1
+"QUADAS-2","holmes2001","patient_selection","Claude","Low","Unclear",0
+"QUADAS-2","holmes2001","index_test","Claude","Low","Low",1
+"QUADAS-2","holmes2001","reference_standard","Claude","High","Low",0
+"QUADAS-2","holmes2001","flow_and_timing","Claude","Low","Unclear",0
+"QUADAS-2","tas2004","patient_selection","ChatGPT","High","High",1
+"QUADAS-2","tas2004","index_test","ChatGPT","Unclear","Low",0
+"QUADAS-2","tas2004","reference_standard","ChatGPT","Low","Low",1
+"QUADAS-2","tas2004","flow_and_timing","ChatGPT","Low","High",0
+"QUADAS-2","tas2004","patient_selection","Sonar","High","High",1
+"QUADAS-2","tas2004","index_test","Sonar","Unclear","Unclear",1
+"QUADAS-2","tas2004","reference_standard","Sonar","Low","Unclear",0
+"QUADAS-2","tas2004","flow_and_timing","Sonar","Low","Low",1
+"QUADAS-2","tas2004","patient_selection","Gemini","High","High",1
+"QUADAS-2","tas2004","index_test","Gemini","Unclear","Low",0
+"QUADAS-2","tas2004","reference_standard","Gemini","Low","Low",1
+"QUADAS-2","tas2004","flow_and_timing","Gemini","Low","Low",1
+"QUADAS-2","tas2004","patient_selection","Claude","High","High",1
+"QUADAS-2","tas2004","index_test","Claude","Unclear","Low",0
+"QUADAS-2","tas2004","reference_standard","Claude","Low","Low",1
+"QUADAS-2","tas2004","flow_and_timing","Claude","Low","High",0
+"QUADAS-2","patel2010","patient_selection","ChatGPT","High","High",1
+"QUADAS-2","patel2010","index_test","ChatGPT","Unclear","Unclear",1
+"QUADAS-2","patel2010","reference_standard","ChatGPT","High","High",1
+"QUADAS-2","patel2010","flow_and_timing","ChatGPT","Low","Low",1
+"QUADAS-2","patel2010","patient_selection","Sonar","High","Low",0
+"QUADAS-2","patel2010","index_test","Sonar","Unclear","Low",0
+"QUADAS-2","patel2010","reference_standard","Sonar","High","Unclear",0
+"QUADAS-2","patel2010","flow_and_timing","Sonar","Low","Low",1
+"QUADAS-2","patel2010","patient_selection","Gemini","High","Low",0
+"QUADAS-2","patel2010","index_test","Gemini","Unclear","Low",0
+"QUADAS-2","patel2010","reference_standard","Gemini","High","High",1
+"QUADAS-2","patel2010","flow_and_timing","Gemini","Low","Low",1
+"QUADAS-2","patel2010","patient_selection","Claude","High","High",1
+"QUADAS-2","patel2010","index_test","Claude","Unclear","Low",0
+"QUADAS-2","patel2010","reference_standard","Claude","High","High",1
+"QUADAS-2","patel2010","flow_and_timing","Claude","Low","Unclear",0
+"QUADAS-2","fox2011","patient_selection","ChatGPT","Low","Low",1
+"QUADAS-2","fox2011","index_test","ChatGPT","Unclear","Low",0
+"QUADAS-2","fox2011","reference_standard","ChatGPT","Low","Low",1
+"QUADAS-2","fox2011","flow_and_timing","ChatGPT","Low","Low",1
+"QUADAS-2","fox2011","patient_selection","Sonar","Low","Unclear",0
+"QUADAS-2","fox2011","index_test","Sonar","Unclear","Low",0
+"QUADAS-2","fox2011","reference_standard","Sonar","Low","Low",1
+"QUADAS-2","fox2011","flow_and_timing","Sonar","Low","Unclear",0
+"QUADAS-2","fox2011","patient_selection","Gemini","Low","High",0
+"QUADAS-2","fox2011","index_test","Gemini","Unclear","Low",0
+"QUADAS-2","fox2011","reference_standard","Gemini","Low","Low",1
+"QUADAS-2","fox2011","flow_and_timing","Gemini","Low","High",0
+"QUADAS-2","fox2011","patient_selection","Claude","Low","High",0
+"QUADAS-2","fox2011","index_test","Claude","Unclear","Low",0
+"QUADAS-2","fox2011","reference_standard","Claude","Low","Unclear",0
+"QUADAS-2","fox2011","flow_and_timing","Claude","Low","High",0
+"QUADAS-2","scaife2013","patient_selection","ChatGPT","Low","Low",1
+"QUADAS-2","scaife2013","index_test","ChatGPT","High","High",1
+"QUADAS-2","scaife2013","reference_standard","ChatGPT","Unclear","Unclear",1
+"QUADAS-2","scaife2013","flow_and_timing","ChatGPT","High","High",1
+"QUADAS-2","scaife2013","patient_selection","Sonar","Low","Unclear",0
+"QUADAS-2","scaife2013","index_test","Sonar","High","Low",0
+"QUADAS-2","scaife2013","reference_standard","Sonar","Unclear","Low",0
+"QUADAS-2","scaife2013","flow_and_timing","Sonar","High","High",1
+"QUADAS-2","scaife2013","patient_selection","Gemini","Low","High",0
+"QUADAS-2","scaife2013","index_test","Gemini","High","Low",0
+"QUADAS-2","scaife2013","reference_standard","Gemini","Unclear","Low",0
+"QUADAS-2","scaife2013","flow_and_timing","Gemini","High","High",1
+"QUADAS-2","scaife2013","patient_selection","Claude","Low","High",0
+"QUADAS-2","scaife2013","index_test","Claude","High","Low",0
+"QUADAS-2","scaife2013","reference_standard","Claude","Unclear","Unclear",1
+"QUADAS-2","scaife2013","flow_and_timing","Claude","High","High",1
+"QUADAS-2","menichini2015","patient_selection","ChatGPT","High","Low",0
+"QUADAS-2","menichini2015","index_test","ChatGPT","Low","Low",1
+"QUADAS-2","menichini2015","reference_standard","ChatGPT","Low","Low",1
+"QUADAS-2","menichini2015","flow_and_timing","ChatGPT","Low","Low",1
+"QUADAS-2","menichini2015","patient_selection","Sonar","High","High",1
+"QUADAS-2","menichini2015","index_test","Sonar","Low","Low",1
+"QUADAS-2","menichini2015","reference_standard","Sonar","Low","Low",1
+"QUADAS-2","menichini2015","flow_and_timing","Sonar","Low","Low",1
+"QUADAS-2","menichini2015","patient_selection","Gemini","High","High",1
+"QUADAS-2","menichini2015","index_test","Gemini","Low","Low",1
+"QUADAS-2","menichini2015","reference_standard","Gemini","Low","Low",1
+"QUADAS-2","menichini2015","flow_and_timing","Gemini","Low","Low",1
+"QUADAS-2","menichini2015","patient_selection","Claude","High","High",1
+"QUADAS-2","menichini2015","index_test","Claude","Low","Low",1
+"QUADAS-2","menichini2015","reference_standard","Claude","Low","Low",1
+"QUADAS-2","menichini2015","flow_and_timing","Claude","Low","Low",1
+"QUADAS-2","calder2017","patient_selection","ChatGPT","High","Low",0
+"QUADAS-2","calder2017","index_test","ChatGPT","High","High",1
+"QUADAS-2","calder2017","reference_standard","ChatGPT","Unclear","Low",0
+"QUADAS-2","calder2017","flow_and_timing","ChatGPT","High","High",1
+"QUADAS-2","calder2017","patient_selection","Sonar","High","Unclear",0
+"QUADAS-2","calder2017","index_test","Sonar","High","Unclear",0
+"QUADAS-2","calder2017","reference_standard","Sonar","Unclear","Unclear",1
+"QUADAS-2","calder2017","flow_and_timing","Sonar","High","High",1
+"QUADAS-2","calder2017","patient_selection","Gemini","High","Unclear",0
+"QUADAS-2","calder2017","index_test","Gemini","High","Unclear",0
+"QUADAS-2","calder2017","reference_standard","Gemini","Unclear","Unclear",1
+"QUADAS-2","calder2017","flow_and_timing","Gemini","High","High",1
+"QUADAS-2","calder2017","patient_selection","Claude","High","High",1
+"QUADAS-2","calder2017","index_test","Claude","High","High",1
+"QUADAS-2","calder2017","reference_standard","Claude","Unclear","Unclear",1
+"QUADAS-2","calder2017","flow_and_timing","Claude","High","High",1
+"QUADAS-2","edwards2020","patient_selection","ChatGPT","High","Low",0
+"QUADAS-2","edwards2020","index_test","ChatGPT","Low","Low",1
+"QUADAS-2","edwards2020","reference_standard","ChatGPT","Unclear","Unclear",1
+"QUADAS-2","edwards2020","flow_and_timing","ChatGPT","High","High",1
+"QUADAS-2","edwards2020","patient_selection","Sonar","High","High",1
+"QUADAS-2","edwards2020","index_test","Sonar","Low","Low",1
+"QUADAS-2","edwards2020","reference_standard","Sonar","Unclear","Unclear",1
+"QUADAS-2","edwards2020","flow_and_timing","Sonar","High","High",1
+"QUADAS-2","edwards2020","patient_selection","Gemini","High","High",1
+"QUADAS-2","edwards2020","index_test","Gemini","Low","Low",1
+"QUADAS-2","edwards2020","reference_standard","Gemini","Unclear","Unclear",1
+"QUADAS-2","edwards2020","flow_and_timing","Gemini","High","High",1
+"QUADAS-2","edwards2020","patient_selection","Claude","High","High",1
+"QUADAS-2","edwards2020","index_test","Claude","Low","Low",1
+"QUADAS-2","edwards2020","reference_standard","Claude","Unclear","Low",0
+"QUADAS-2","edwards2020","flow_and_timing","Claude","High","High",1
+"QUADAS-2","vasquez2020","patient_selection","ChatGPT","High","Low",0
+"QUADAS-2","vasquez2020","index_test","ChatGPT","Low","High",0
+"QUADAS-2","vasquez2020","reference_standard","ChatGPT","Low","Low",1
+"QUADAS-2","vasquez2020","flow_and_timing","ChatGPT","High","High",1
+"QUADAS-2","vasquez2020","patient_selection","Sonar","High","High",1
+"QUADAS-2","vasquez2020","index_test","Sonar","Low","Unclear",0
+"QUADAS-2","vasquez2020","reference_standard","Sonar","Low","Unclear",0
+"QUADAS-2","vasquez2020","flow_and_timing","Sonar","High","High",1
+"QUADAS-2","vasquez2020","patient_selection","Gemini","High","High",1
+"QUADAS-2","vasquez2020","index_test","Gemini","Low","Low",1
+"QUADAS-2","vasquez2020","reference_standard","Gemini","Low","High",0
+"QUADAS-2","vasquez2020","flow_and_timing","Gemini","High","High",1
+"QUADAS-2","vasquez2020","patient_selection","Claude","High","High",1
+"QUADAS-2","vasquez2020","index_test","Claude","Low","Unclear",0
+"QUADAS-2","vasquez2020","reference_standard","Claude","Low","High",0
+"QUADAS-2","vasquez2020","flow_and_timing","Claude","High","High",1
+"QUADAS-2","ugalde2021","patient_selection","ChatGPT","High","High",1
+"QUADAS-2","ugalde2021","index_test","ChatGPT","Unclear","Unclear",1
+"QUADAS-2","ugalde2021","reference_standard","ChatGPT","Low","Low",1
+"QUADAS-2","ugalde2021","flow_and_timing","ChatGPT","Low","Unclear",0
+"QUADAS-2","ugalde2021","patient_selection","Sonar","High","High",1
+"QUADAS-2","ugalde2021","index_test","Sonar","Unclear","Unclear",1
+"QUADAS-2","ugalde2021","reference_standard","Sonar","Low","Unclear",0
+"QUADAS-2","ugalde2021","flow_and_timing","Sonar","Low","High",0
+"QUADAS-2","ugalde2021","patient_selection","Gemini","High","High",1
+"QUADAS-2","ugalde2021","index_test","Gemini","Unclear","Low",0
+"QUADAS-2","ugalde2021","reference_standard","Gemini","Low","Unclear",0
+"QUADAS-2","ugalde2021","flow_and_timing","Gemini","Low","High",0
+"QUADAS-2","ugalde2021","patient_selection","Claude","High","High",1
+"QUADAS-2","ugalde2021","index_test","Claude","Unclear","Low",0
+"QUADAS-2","ugalde2021","reference_standard","Claude","Low","Unclear",0
+"QUADAS-2","ugalde2021","flow_and_timing","Claude","Low","High",0
+"QUADAS-2","detereos2022","patient_selection","ChatGPT","High","High",1
+"QUADAS-2","detereos2022","index_test","ChatGPT","Unclear","Unclear",1
+"QUADAS-2","detereos2022","reference_standard","ChatGPT","Unclear","Low",0
+"QUADAS-2","detereos2022","flow_and_timing","ChatGPT","Low","Low",1
+"QUADAS-2","detereos2022","patient_selection","Sonar","High","Unclear",0
+"QUADAS-2","detereos2022","index_test","Sonar","Unclear","High",0
+"QUADAS-2","detereos2022","reference_standard","Sonar","Unclear","Unclear",1
+"QUADAS-2","detereos2022","flow_and_timing","Sonar","Low","Low",1
+"QUADAS-2","detereos2022","patient_selection","Gemini","High","High",1
+"QUADAS-2","detereos2022","index_test","Gemini","Unclear","Unclear",1
+"QUADAS-2","detereos2022","reference_standard","Gemini","Unclear","Unclear",1
+"QUADAS-2","detereos2022","flow_and_timing","Gemini","Low","Low",1
+"QUADAS-2","detereos2022","patient_selection","Claude","High","High",1
+"QUADAS-2","detereos2022","index_test","Claude","Unclear","Low",0
+"QUADAS-2","detereos2022","reference_standard","Claude","Unclear","Unclear",1
+"QUADAS-2","detereos2022","flow_and_timing","Claude","Low","High",0
+"QUADAS-2","inci2024","patient_selection","ChatGPT","High","Low",0
+"QUADAS-2","inci2024","index_test","ChatGPT","High","Unclear",0
+"QUADAS-2","inci2024","reference_standard","ChatGPT","Low","Low",1
+"QUADAS-2","inci2024","flow_and_timing","ChatGPT","Low","Low",1
+"QUADAS-2","inci2024","patient_selection","Sonar","High","High",1
+"QUADAS-2","inci2024","index_test","Sonar","High","Unclear",0
+"QUADAS-2","inci2024","reference_standard","Sonar","Low","Unclear",0
+"QUADAS-2","inci2024","flow_and_timing","Sonar","Low","Unclear",0
+"QUADAS-2","inci2024","patient_selection","Gemini","High","High",1
+"QUADAS-2","inci2024","index_test","Gemini","High","Unclear",0
+"QUADAS-2","inci2024","reference_standard","Gemini","Low","Unclear",0
+"QUADAS-2","inci2024","flow_and_timing","Gemini","Low","Unclear",0
+"QUADAS-2","inci2024","patient_selection","Claude","High","High",1
+"QUADAS-2","inci2024","index_test","Claude","High","Unclear",0
+"QUADAS-2","inci2024","reference_standard","Claude","Low","Unclear",0
+"QUADAS-2","inci2024","flow_and_timing","Claude","Low","High",0
+"JBI","chan1982","demographics","Sonar","Yes","Yes",1
+"JBI","chan1982","history","Sonar","Yes","Unclear",0
+"JBI","chan1982","clinical_condition","Sonar","Yes","Yes",1
+"JBI","chan1982","diagnostics","Sonar","Yes","Yes",1
+"JBI","chan1982","intervention","Sonar","Not applicable","Not applicable",1
+"JBI","chan1982","post_intervention","Sonar","Not applicable","Not applicable",1
+"JBI","chan1982","advserse_events","Sonar","Not applicable","Not applicable",1
+"JBI","chan1982","lessons_clear","Sonar","Yes","Yes",1
+"JBI","chan1982","demographics","ChatGPT","Yes","Yes",1
+"JBI","chan1982","history","ChatGPT","Yes","Unclear",0
+"JBI","chan1982","clinical_condition","ChatGPT","Yes","Yes",1
+"JBI","chan1982","diagnostics","ChatGPT","Yes","Yes",1
+"JBI","chan1982","intervention","ChatGPT","Not applicable","Not applicable",1
+"JBI","chan1982","post_intervention","ChatGPT","Not applicable","Not applicable",1
+"JBI","chan1982","advserse_events","ChatGPT","Not applicable","No",0
+"JBI","chan1982","lessons_clear","ChatGPT","Yes","Yes",1
+"JBI","chan1982","demographics","Gemini","Yes","Yes",1
+"JBI","chan1982","history","Gemini","Yes","No",0
+"JBI","chan1982","clinical_condition","Gemini","Yes","Yes",1
+"JBI","chan1982","diagnostics","Gemini","Yes","Yes",1
+"JBI","chan1982","intervention","Gemini","Not applicable","Not applicable",1
+"JBI","chan1982","post_intervention","Gemini","Not applicable","Not applicable",1
+"JBI","chan1982","advserse_events","Gemini","Not applicable","Not applicable",1
+"JBI","chan1982","lessons_clear","Gemini","Yes","Yes",1
+"JBI","chan1982","demographics","Claude","Yes","Yes",1
+"JBI","chan1982","history","Claude","Yes","Unclear",0
+"JBI","chan1982","clinical_condition","Claude","Yes","Yes",1
+"JBI","chan1982","diagnostics","Claude","Yes","Yes",1
+"JBI","chan1982","intervention","Claude","Not applicable","Not applicable",1
+"JBI","chan1982","post_intervention","Claude","Not applicable","Not applicable",1
+"JBI","chan1982","advserse_events","Claude","Not applicable","Not applicable",1
+"JBI","chan1982","lessons_clear","Claude","Yes","Yes",1
+"JBI","chang2022","demographics","Sonar","Yes","Yes",1
+"JBI","chang2022","history","Sonar","Yes","Yes",1
+"JBI","chang2022","clinical_condition","Sonar","Yes","Yes",1
+"JBI","chang2022","diagnostics","Sonar","Yes","Yes",1
+"JBI","chang2022","intervention","Sonar","Yes","Unclear",0
+"JBI","chang2022","post_intervention","Sonar","Yes","Yes",1
+"JBI","chang2022","advserse_events","Sonar","Yes","Yes",1
+"JBI","chang2022","lessons_clear","Sonar","Yes","Yes",1
+"JBI","chang2022","demographics","ChatGPT","Yes","Yes",1
+"JBI","chang2022","history","ChatGPT","Yes","Yes",1
+"JBI","chang2022","clinical_condition","ChatGPT","Yes","Yes",1
+"JBI","chang2022","diagnostics","ChatGPT","Yes","Yes",1
+"JBI","chang2022","intervention","ChatGPT","Yes","Yes",1
+"JBI","chang2022","post_intervention","ChatGPT","Yes","Yes",1
+"JBI","chang2022","advserse_events","ChatGPT","Yes","Yes",1
+"JBI","chang2022","lessons_clear","ChatGPT","Yes","Yes",1
+"JBI","chang2022","demographics","Gemini","Yes","Yes",1
+"JBI","chang2022","history","Gemini","Yes","Yes",1
+"JBI","chang2022","clinical_condition","Gemini","Yes","Yes",1
+"JBI","chang2022","diagnostics","Gemini","Yes","Yes",1
+"JBI","chang2022","intervention","Gemini","Yes","No",0
+"JBI","chang2022","post_intervention","Gemini","Yes","Yes",1
+"JBI","chang2022","advserse_events","Gemini","Yes","No",0
+"JBI","chang2022","lessons_clear","Gemini","Yes","Yes",1
+"JBI","chang2022","demographics","Claude","Yes","Yes",1
+"JBI","chang2022","history","Claude","Yes","Yes",1
+"JBI","chang2022","clinical_condition","Claude","Yes","Yes",1
+"JBI","chang2022","diagnostics","Claude","Yes","Yes",1
+"JBI","chang2022","intervention","Claude","Yes","Yes",1
+"JBI","chang2022","post_intervention","Claude","Yes","Yes",1
+"JBI","chang2022","advserse_events","Claude","Yes","Unclear",0
+"JBI","chang2022","lessons_clear","Claude","Yes","Yes",1
+"JBI","cole1996","demographics","Sonar","Yes","Yes",1
+"JBI","cole1996","history","Sonar","Yes","No",0
+"JBI","cole1996","clinical_condition","Sonar","Yes","Yes",1
+"JBI","cole1996","diagnostics","Sonar","Not applicable","Yes",0
+"JBI","cole1996","intervention","Sonar","Not applicable","Not applicable",1
+"JBI","cole1996","post_intervention","Sonar","Not applicable","Yes",0
+"JBI","cole1996","advserse_events","Sonar","Not applicable","Yes",0
+"JBI","cole1996","lessons_clear","Sonar","Yes","Yes",1
+"JBI","cole1996","demographics","ChatGPT","Yes","Unclear",0
+"JBI","cole1996","history","ChatGPT","Yes","No",0
+"JBI","cole1996","clinical_condition","ChatGPT","Yes","Yes",1
+"JBI","cole1996","diagnostics","ChatGPT","Not applicable","Yes",0
+"JBI","cole1996","intervention","ChatGPT","Not applicable","Not applicable",1
+"JBI","cole1996","post_intervention","ChatGPT","Not applicable","Not applicable",1
+"JBI","cole1996","advserse_events","ChatGPT","Not applicable","Yes",0
+"JBI","cole1996","lessons_clear","ChatGPT","Yes","Yes",1
+"JBI","cole1996","demographics","Gemini","Yes","No",0
+"JBI","cole1996","history","Gemini","Yes","No",0
+"JBI","cole1996","clinical_condition","Gemini","Yes","Yes",1
+"JBI","cole1996","diagnostics","Gemini","Not applicable","Yes",0
+"JBI","cole1996","intervention","Gemini","Not applicable","Not applicable",1
+"JBI","cole1996","post_intervention","Gemini","Not applicable","Not applicable",1
+"JBI","cole1996","advserse_events","Gemini","Not applicable","Not applicable",1
+"JBI","cole1996","lessons_clear","Gemini","Yes","Yes",1
+"JBI","cole1996","demographics","Claude","Yes","No",0
+"JBI","cole1996","history","Claude","Yes","No",0
+"JBI","cole1996","clinical_condition","Claude","Yes","Yes",1
+"JBI","cole1996","diagnostics","Claude","Not applicable","Yes",0
+"JBI","cole1996","intervention","Claude","Not applicable","Not applicable",1
+"JBI","cole1996","post_intervention","Claude","Not applicable","Not applicable",1
+"JBI","cole1996","advserse_events","Claude","Not applicable","Not applicable",1
+"JBI","cole1996","lessons_clear","Claude","Yes","Yes",1
+"JBI","colalam1996","demographics","Sonar","Yes","Yes",1
+"JBI","colalam1996","history","Sonar","Yes","Yes",1
+"JBI","colalam1996","clinical_condition","Sonar","Yes","Yes",1
+"JBI","colalam1996","diagnostics","Sonar","Yes","Yes",1
+"JBI","colalam1996","intervention","Sonar","Yes","Yes",1
+"JBI","colalam1996","post_intervention","Sonar","Yes","Yes",1
+"JBI","colalam1996","advserse_events","Sonar","Not applicable","Yes",0
+"JBI","colalam1996","lessons_clear","Sonar","Yes","Yes",1
+"JBI","colalam1996","demographics","ChatGPT","Yes","Yes",1
+"JBI","colalam1996","history","ChatGPT","Yes","Yes",1
+"JBI","colalam1996","clinical_condition","ChatGPT","Yes","Yes",1
+"JBI","colalam1996","diagnostics","ChatGPT","Yes","Yes",1
+"JBI","colalam1996","intervention","ChatGPT","Yes","Yes",1
+"JBI","colalam1996","post_intervention","ChatGPT","Yes","Yes",1
+"JBI","colalam1996","advserse_events","ChatGPT","Not applicable","Yes",0
+"JBI","colalam1996","lessons_clear","ChatGPT","Yes","Yes",1
+"JBI","colalam1996","demographics","Gemini","Yes","Yes",1
+"JBI","colalam1996","history","Gemini","Yes","Yes",1
+"JBI","colalam1996","clinical_condition","Gemini","Yes","Yes",1
+"JBI","colalam1996","diagnostics","Gemini","Yes","Yes",1
+"JBI","colalam1996","intervention","Gemini","Yes","Yes",1
+"JBI","colalam1996","post_intervention","Gemini","Yes","Yes",1
+"JBI","colalam1996","advserse_events","Gemini","Not applicable","No",0
+"JBI","colalam1996","lessons_clear","Gemini","Yes","Yes",1
+"JBI","colalam1996","demographics","Claude","Yes","Yes",1
+"JBI","colalam1996","history","Claude","Yes","Yes",1
+"JBI","colalam1996","clinical_condition","Claude","Yes","Yes",1
+"JBI","colalam1996","diagnostics","Claude","Yes","Yes",1
+"JBI","colalam1996","intervention","Claude","Yes","Yes",1
+"JBI","colalam1996","post_intervention","Claude","Yes","Yes",1
+"JBI","colalam1996","advserse_events","Claude","Not applicable","Yes",0
+"JBI","colalam1996","lessons_clear","Claude","Yes","Yes",1
+"JBI","dinca2019","demographics","Sonar","Yes","Yes",1
+"JBI","dinca2019","history","Sonar","Yes","Yes",1
+"JBI","dinca2019","clinical_condition","Sonar","Yes","Yes",1
+"JBI","dinca2019","diagnostics","Sonar","Yes","Yes",1
+"JBI","dinca2019","intervention","Sonar","Yes","Yes",1
+"JBI","dinca2019","post_intervention","Sonar","Yes","Yes",1
+"JBI","dinca2019","advserse_events","Sonar","Not applicable","Yes",0
+"JBI","dinca2019","lessons_clear","Sonar","Yes","Yes",1
+"JBI","dinca2019","demographics","ChatGPT","Yes","Yes",1
+"JBI","dinca2019","history","ChatGPT","Yes","Yes",1
+"JBI","dinca2019","clinical_condition","ChatGPT","Yes","Yes",1
+"JBI","dinca2019","diagnostics","ChatGPT","Yes","Yes",1
+"JBI","dinca2019","intervention","ChatGPT","Yes","Yes",1
+"JBI","dinca2019","post_intervention","ChatGPT","Yes","Yes",1
+"JBI","dinca2019","advserse_events","ChatGPT","Not applicable","Yes",0
+"JBI","dinca2019","lessons_clear","ChatGPT","Yes","Yes",1
+"JBI","dinca2019","demographics","Gemini","Yes","Yes",1
+"JBI","dinca2019","history","Gemini","Yes","Yes",1
+"JBI","dinca2019","clinical_condition","Gemini","Yes","Yes",1
+"JBI","dinca2019","diagnostics","Gemini","Yes","Yes",1
+"JBI","dinca2019","intervention","Gemini","Yes","Yes",1
+"JBI","dinca2019","post_intervention","Gemini","Yes","Yes",1
+"JBI","dinca2019","advserse_events","Gemini","Not applicable","Yes",0
+"JBI","dinca2019","lessons_clear","Gemini","Yes","Yes",1
+"JBI","dinca2019","demographics","Claude","Yes","Yes",1
+"JBI","dinca2019","history","Claude","Yes","Unclear",0
+"JBI","dinca2019","clinical_condition","Claude","Yes","Yes",1
+"JBI","dinca2019","diagnostics","Claude","Yes","Yes",1
+"JBI","dinca2019","intervention","Claude","Yes","Yes",1
+"JBI","dinca2019","post_intervention","Claude","Yes","Yes",1
+"JBI","dinca2019","advserse_events","Claude","Not applicable","No",0
+"JBI","dinca2019","lessons_clear","Claude","Yes","Yes",1
+"JBI","ekpenen2025","demographics","Sonar","Yes","Yes",1
+"JBI","ekpenen2025","history","Sonar","Yes","Yes",1
+"JBI","ekpenen2025","clinical_condition","Sonar","Yes","Yes",1
+"JBI","ekpenen2025","diagnostics","Sonar","Yes","Yes",1
+"JBI","ekpenen2025","intervention","Sonar","Yes","Yes",1
+"JBI","ekpenen2025","post_intervention","Sonar","Yes","Yes",1
+"JBI","ekpenen2025","advserse_events","Sonar","Not applicable","Yes",0
+"JBI","ekpenen2025","lessons_clear","Sonar","Yes","Yes",1
+"JBI","ekpenen2025","demographics","ChatGPT","Yes","Yes",1
+"JBI","ekpenen2025","history","ChatGPT","Yes","Yes",1
+"JBI","ekpenen2025","clinical_condition","ChatGPT","Yes","Yes",1
+"JBI","ekpenen2025","diagnostics","ChatGPT","Yes","Yes",1
+"JBI","ekpenen2025","intervention","ChatGPT","Yes","Yes",1
+"JBI","ekpenen2025","post_intervention","ChatGPT","Yes","Yes",1
+"JBI","ekpenen2025","advserse_events","ChatGPT","Not applicable","Yes",0
+"JBI","ekpenen2025","lessons_clear","ChatGPT","Yes","Yes",1
+"JBI","ekpenen2025","demographics","Gemini","Yes","Yes",1
+"JBI","ekpenen2025","history","Gemini","Yes","Yes",1
+"JBI","ekpenen2025","clinical_condition","Gemini","Yes","Yes",1
+"JBI","ekpenen2025","diagnostics","Gemini","Yes","Yes",1
+"JBI","ekpenen2025","intervention","Gemini","Yes","Yes",1
+"JBI","ekpenen2025","post_intervention","Gemini","Yes","Yes",1
+"JBI","ekpenen2025","advserse_events","Gemini","Not applicable","Not applicable",1
+"JBI","ekpenen2025","lessons_clear","Gemini","Yes","Yes",1
+"JBI","ekpenen2025","demographics","Claude","Yes","Yes",1
+"JBI","ekpenen2025","history","Claude","Yes","Yes",1
+"JBI","ekpenen2025","clinical_condition","Claude","Yes","Yes",1
+"JBI","ekpenen2025","diagnostics","Claude","Yes","Yes",1
+"JBI","ekpenen2025","intervention","Claude","Yes","Unclear",0
+"JBI","ekpenen2025","post_intervention","Claude","Yes","Unclear",0
+"JBI","ekpenen2025","advserse_events","Claude","Not applicable","No",0
+"JBI","ekpenen2025","lessons_clear","Claude","Yes","Yes",1
+"JBI","faqeih2009","demographics","Sonar","Yes","Yes",1
+"JBI","faqeih2009","history","Sonar","Yes","Yes",1
+"JBI","faqeih2009","clinical_condition","Sonar","Yes","Yes",1
+"JBI","faqeih2009","diagnostics","Sonar","Yes","Yes",1
+"JBI","faqeih2009","intervention","Sonar","Yes","Unclear",0
+"JBI","faqeih2009","post_intervention","Sonar","Yes","Yes",1
+"JBI","faqeih2009","advserse_events","Sonar","Not applicable","Yes",0
+"JBI","faqeih2009","lessons_clear","Sonar","Yes","Yes",1
+"JBI","faqeih2009","demographics","ChatGPT","Yes","Yes",1
+"JBI","faqeih2009","history","ChatGPT","Yes","Yes",1
+"JBI","faqeih2009","clinical_condition","ChatGPT","Yes","Yes",1
+"JBI","faqeih2009","diagnostics","ChatGPT","Yes","Yes",1
+"JBI","faqeih2009","intervention","ChatGPT","Yes","Yes",1
+"JBI","faqeih2009","post_intervention","ChatGPT","Yes","Yes",1
+"JBI","faqeih2009","advserse_events","ChatGPT","Not applicable","Yes",0
+"JBI","faqeih2009","lessons_clear","ChatGPT","Yes","Yes",1
+"JBI","faqeih2009","demographics","Gemini","Yes","Yes",1
+"JBI","faqeih2009","history","Gemini","Yes","Yes",1
+"JBI","faqeih2009","clinical_condition","Gemini","Yes","Yes",1
+"JBI","faqeih2009","diagnostics","Gemini","Yes","Yes",1
+"JBI","faqeih2009","intervention","Gemini","Yes","Yes",1
+"JBI","faqeih2009","post_intervention","Gemini","Yes","Yes",1
+"JBI","faqeih2009","advserse_events","Gemini","Not applicable","Not applicable",1
+"JBI","faqeih2009","lessons_clear","Gemini","Yes","Yes",1
+"JBI","faqeih2009","demographics","Claude","Yes","Yes",1
+"JBI","faqeih2009","history","Claude","Yes","Yes",1
+"JBI","faqeih2009","clinical_condition","Claude","Yes","Unclear",0
+"JBI","faqeih2009","diagnostics","Claude","Yes","Yes",1
+"JBI","faqeih2009","intervention","Claude","Yes","Yes",1
+"JBI","faqeih2009","post_intervention","Claude","Yes","Yes",1
+"JBI","faqeih2009","advserse_events","Claude","Not applicable","Not applicable",1
+"JBI","faqeih2009","lessons_clear","Claude","Yes","Yes",1
+"JBI","ganesh20024","demographics","Sonar","No","Yes",0
+"JBI","ganesh20024","history","Sonar","Yes","Yes",1
+"JBI","ganesh20024","clinical_condition","Sonar","Yes","Yes",1
+"JBI","ganesh20024","diagnostics","Sonar","Yes","Yes",1
+"JBI","ganesh20024","intervention","Sonar","Yes","Unclear",0
+"JBI","ganesh20024","post_intervention","Sonar","No","Unclear",0
+"JBI","ganesh20024","advserse_events","Sonar","Not applicable","Yes",0
+"JBI","ganesh20024","lessons_clear","Sonar","Yes","Yes",1
+"JBI","ganesh20024","demographics","ChatGPT","No","Yes",0
+"JBI","ganesh20024","history","ChatGPT","Yes","Yes",1
+"JBI","ganesh20024","clinical_condition","ChatGPT","Yes","Yes",1
+"JBI","ganesh20024","diagnostics","ChatGPT","Yes","Yes",1
+"JBI","ganesh20024","intervention","ChatGPT","Yes","Unclear",0
+"JBI","ganesh20024","post_intervention","ChatGPT","No","No",1
+"JBI","ganesh20024","advserse_events","ChatGPT","Not applicable","Yes",0
+"JBI","ganesh20024","lessons_clear","ChatGPT","Yes","Yes",1
+"JBI","ganesh20024","demographics","Gemini","No","Yes",0
+"JBI","ganesh20024","history","Gemini","Yes","Yes",1
+"JBI","ganesh20024","clinical_condition","Gemini","Yes","Yes",1
+"JBI","ganesh20024","diagnostics","Gemini","Yes","Yes",1
+"JBI","ganesh20024","intervention","Gemini","Yes","No",0
+"JBI","ganesh20024","post_intervention","Gemini","No","No",1
+"JBI","ganesh20024","advserse_events","Gemini","Not applicable","Not applicable",1
+"JBI","ganesh20024","lessons_clear","Gemini","Yes","Yes",1
+"JBI","ganesh20024","demographics","Claude","No","Unclear",0
+"JBI","ganesh20024","history","Claude","Yes","Yes",1
+"JBI","ganesh20024","clinical_condition","Claude","Yes","Yes",1
+"JBI","ganesh20024","diagnostics","Claude","Yes","Yes",1
+"JBI","ganesh20024","intervention","Claude","Yes","No",0
+"JBI","ganesh20024","post_intervention","Claude","No","No",1
+"JBI","ganesh20024","advserse_events","Claude","Not applicable","No",0
+"JBI","ganesh20024","lessons_clear","Claude","Yes","Yes",1
+"JBI","groninger2005","demographics","Sonar","Yes","Yes",1
+"JBI","groninger2005","history","Sonar","Yes","Yes",1
+"JBI","groninger2005","clinical_condition","Sonar","Yes","Yes",1
+"JBI","groninger2005","diagnostics","Sonar","Yes","Yes",1
+"JBI","groninger2005","intervention","Sonar","Yes","Yes",1
+"JBI","groninger2005","post_intervention","Sonar","Yes","Yes",1
+"JBI","groninger2005","advserse_events","Sonar","Not applicable","Yes",0
+"JBI","groninger2005","lessons_clear","Sonar","Yes","Yes",1
+"JBI","groninger2005","demographics","ChatGPT","Yes","Yes",1
+"JBI","groninger2005","history","ChatGPT","Yes","Yes",1
+"JBI","groninger2005","clinical_condition","ChatGPT","Yes","Yes",1
+"JBI","groninger2005","diagnostics","ChatGPT","Yes","Yes",1
+"JBI","groninger2005","intervention","ChatGPT","Yes","Yes",1
+"JBI","groninger2005","post_intervention","ChatGPT","Yes","Yes",1
+"JBI","groninger2005","advserse_events","ChatGPT","Not applicable","Yes",0
+"JBI","groninger2005","lessons_clear","ChatGPT","Yes","Yes",1
+"JBI","groninger2005","demographics","Gemini","Yes","Yes",1
+"JBI","groninger2005","history","Gemini","Yes","Yes",1
+"JBI","groninger2005","clinical_condition","Gemini","Yes","Yes",1
+"JBI","groninger2005","diagnostics","Gemini","Yes","Yes",1
+"JBI","groninger2005","intervention","Gemini","Yes","Yes",1
+"JBI","groninger2005","post_intervention","Gemini","Yes","Yes",1
+"JBI","groninger2005","advserse_events","Gemini","Not applicable","Yes",0
+"JBI","groninger2005","lessons_clear","Gemini","Yes","Yes",1
+"JBI","groninger2005","demographics","Claude","Yes","Yes",1
+"JBI","groninger2005","history","Claude","Yes","Yes",1
+"JBI","groninger2005","clinical_condition","Claude","Yes","Yes",1
+"JBI","groninger2005","diagnostics","Claude","Yes","Yes",1
+"JBI","groninger2005","intervention","Claude","Yes","Yes",1
+"JBI","groninger2005","post_intervention","Claude","Yes","Yes",1
+"JBI","groninger2005","advserse_events","Claude","Not applicable","Yes",0
+"JBI","groninger2005","lessons_clear","Claude","Yes","Yes",1
+"JBI","mondal2003","demographics","Sonar","Yes","Yes",1
+"JBI","mondal2003","history","Sonar","Yes","Yes",1
+"JBI","mondal2003","clinical_condition","Sonar","Yes","Yes",1
+"JBI","mondal2003","diagnostics","Sonar","Yes","Yes",1
+"JBI","mondal2003","intervention","Sonar","Not applicable","No",0
+"JBI","mondal2003","post_intervention","Sonar","Not applicable","Unclear",0
+"JBI","mondal2003","advserse_events","Sonar","Not applicable","Yes",0
+"JBI","mondal2003","lessons_clear","Sonar","No","Yes",0
+"JBI","mondal2003","demographics","ChatGPT","Yes","Yes",1
+"JBI","mondal2003","history","ChatGPT","Yes","Yes",1
+"JBI","mondal2003","clinical_condition","ChatGPT","Yes","Yes",1
+"JBI","mondal2003","diagnostics","ChatGPT","Yes","Yes",1
+"JBI","mondal2003","intervention","ChatGPT","Not applicable","No",0
+"JBI","mondal2003","post_intervention","ChatGPT","Not applicable","No",0
+"JBI","mondal2003","advserse_events","ChatGPT","Not applicable","Yes",0
+"JBI","mondal2003","lessons_clear","ChatGPT","No","Yes",0
+"JBI","mondal2003","demographics","Gemini","Yes","Yes",1
+"JBI","mondal2003","history","Gemini","Yes","Yes",1
+"JBI","mondal2003","clinical_condition","Gemini","Yes","Yes",1
+"JBI","mondal2003","diagnostics","Gemini","Yes","Yes",1
+"JBI","mondal2003","intervention","Gemini","Not applicable","No",0
+"JBI","mondal2003","post_intervention","Gemini","Not applicable","Not applicable",1
+"JBI","mondal2003","advserse_events","Gemini","Not applicable","Not applicable",1
+"JBI","mondal2003","lessons_clear","Gemini","No","Yes",0
+"JBI","mondal2003","demographics","Claude","Yes","Yes",1
+"JBI","mondal2003","history","Claude","Yes","Yes",1
+"JBI","mondal2003","clinical_condition","Claude","Yes","Yes",1
+"JBI","mondal2003","diagnostics","Claude","Yes","Yes",1
+"JBI","mondal2003","intervention","Claude","Not applicable","No",0
+"JBI","mondal2003","post_intervention","Claude","Not applicable","No",0
+"JBI","mondal2003","advserse_events","Claude","Not applicable","Not applicable",1
+"JBI","mondal2003","lessons_clear","Claude","No","Yes",0
+"JBI","nakamura2024","demographics","Sonar","Yes","Yes",1
+"JBI","nakamura2024","history","Sonar","Yes","Yes",1
+"JBI","nakamura2024","clinical_condition","Sonar","Yes","Yes",1
+"JBI","nakamura2024","diagnostics","Sonar","Yes","Yes",1
+"JBI","nakamura2024","intervention","Sonar","Yes","Yes",1
+"JBI","nakamura2024","post_intervention","Sonar","Yes","Yes",1
+"JBI","nakamura2024","advserse_events","Sonar","Not applicable","Yes",0
+"JBI","nakamura2024","lessons_clear","Sonar","Yes","Yes",1
+"JBI","nakamura2024","demographics","ChatGPT","Yes","Yes",1
+"JBI","nakamura2024","history","ChatGPT","Yes","Yes",1
+"JBI","nakamura2024","clinical_condition","ChatGPT","Yes","Yes",1
+"JBI","nakamura2024","diagnostics","ChatGPT","Yes","Yes",1
+"JBI","nakamura2024","intervention","ChatGPT","Yes","Yes",1
+"JBI","nakamura2024","post_intervention","ChatGPT","Yes","Yes",1
+"JBI","nakamura2024","advserse_events","ChatGPT","Not applicable","Yes",0
+"JBI","nakamura2024","lessons_clear","ChatGPT","Yes","Yes",1
+"JBI","nakamura2024","demographics","Gemini","Yes","Yes",1
+"JBI","nakamura2024","history","Gemini","Yes","Yes",1
+"JBI","nakamura2024","clinical_condition","Gemini","Yes","Yes",1
+"JBI","nakamura2024","diagnostics","Gemini","Yes","Yes",1
+"JBI","nakamura2024","intervention","Gemini","Yes","Yes",1
+"JBI","nakamura2024","post_intervention","Gemini","Yes","Yes",1
+"JBI","nakamura2024","advserse_events","Gemini","Not applicable","No",0
+"JBI","nakamura2024","lessons_clear","Gemini","Yes","Yes",1
+"JBI","nakamura2024","demographics","Claude","Yes","Yes",1
+"JBI","nakamura2024","history","Claude","Yes","Yes",1
+"JBI","nakamura2024","clinical_condition","Claude","Yes","Yes",1
+"JBI","nakamura2024","diagnostics","Claude","Yes","Yes",1
+"JBI","nakamura2024","intervention","Claude","Yes","Yes",1
+"JBI","nakamura2024","post_intervention","Claude","Yes","Yes",1
+"JBI","nakamura2024","advserse_events","Claude","Not applicable","Yes",0
+"JBI","nakamura2024","lessons_clear","Claude","Yes","Yes",1
+"JBI","parmar2007","demographics","Sonar","Yes","Yes",1
+"JBI","parmar2007","history","Sonar","Yes","Yes",1
+"JBI","parmar2007","clinical_condition","Sonar","Yes","Yes",1
+"JBI","parmar2007","diagnostics","Sonar","Yes","Yes",1
+"JBI","parmar2007","intervention","Sonar","Yes","Yes",1
+"JBI","parmar2007","post_intervention","Sonar","Yes","Yes",1
+"JBI","parmar2007","advserse_events","Sonar","Yes","Yes",1
+"JBI","parmar2007","lessons_clear","Sonar","Yes","Yes",1
+"JBI","parmar2007","demographics","ChatGPT","Yes","Yes",1
+"JBI","parmar2007","history","ChatGPT","Yes","Yes",1
+"JBI","parmar2007","clinical_condition","ChatGPT","Yes","Yes",1
+"JBI","parmar2007","diagnostics","ChatGPT","Yes","Yes",1
+"JBI","parmar2007","intervention","ChatGPT","Yes","Yes",1
+"JBI","parmar2007","post_intervention","ChatGPT","Yes","Yes",1
+"JBI","parmar2007","advserse_events","ChatGPT","Yes","Yes",1
+"JBI","parmar2007","lessons_clear","ChatGPT","Yes","Yes",1
+"JBI","parmar2007","demographics","Gemini","Yes","Yes",1
+"JBI","parmar2007","history","Gemini","Yes","Yes",1
+"JBI","parmar2007","clinical_condition","Gemini","Yes","Yes",1
+"JBI","parmar2007","diagnostics","Gemini","Yes","Yes",1
+"JBI","parmar2007","intervention","Gemini","Yes","Yes",1
+"JBI","parmar2007","post_intervention","Gemini","Yes","Yes",1
+"JBI","parmar2007","advserse_events","Gemini","Yes","Yes",1
+"JBI","parmar2007","lessons_clear","Gemini","Yes","Yes",1
+"JBI","parmar2007","demographics","Claude","Yes","Yes",1
+"JBI","parmar2007","history","Claude","Yes","Yes",1
+"JBI","parmar2007","clinical_condition","Claude","Yes","Yes",1
+"JBI","parmar2007","diagnostics","Claude","Yes","Yes",1
+"JBI","parmar2007","intervention","Claude","Yes","Yes",1
+"JBI","parmar2007","post_intervention","Claude","Yes","Yes",1
+"JBI","parmar2007","advserse_events","Claude","Yes","Yes",1
+"JBI","parmar2007","lessons_clear","Claude","Yes","Yes",1
+"JBI","scollo2018","demographics","Sonar","Yes","Yes",1
+"JBI","scollo2018","history","Sonar","Yes","Yes",1
+"JBI","scollo2018","clinical_condition","Sonar","Yes","Yes",1
+"JBI","scollo2018","diagnostics","Sonar","Yes","Yes",1
+"JBI","scollo2018","intervention","Sonar","Yes","Yes",1
+"JBI","scollo2018","post_intervention","Sonar","Yes","Yes",1
+"JBI","scollo2018","advserse_events","Sonar","Not applicable","Yes",0
+"JBI","scollo2018","lessons_clear","Sonar","Yes","Yes",1
+"JBI","scollo2018","demographics","ChatGPT","Yes","Yes",1
+"JBI","scollo2018","history","ChatGPT","Yes","Yes",1
+"JBI","scollo2018","clinical_condition","ChatGPT","Yes","Yes",1
+"JBI","scollo2018","diagnostics","ChatGPT","Yes","Yes",1
+"JBI","scollo2018","intervention","ChatGPT","Yes","Yes",1
+"JBI","scollo2018","post_intervention","ChatGPT","Yes","Yes",1
+"JBI","scollo2018","advserse_events","ChatGPT","Not applicable","Yes",0
+"JBI","scollo2018","lessons_clear","ChatGPT","Yes","Yes",1
+"JBI","scollo2018","demographics","Gemini","Yes","Yes",1
+"JBI","scollo2018","history","Gemini","Yes","No",0
+"JBI","scollo2018","clinical_condition","Gemini","Yes","Yes",1
+"JBI","scollo2018","diagnostics","Gemini","Yes","Yes",1
+"JBI","scollo2018","intervention","Gemini","Yes","Yes",1
+"JBI","scollo2018","post_intervention","Gemini","Yes","Yes",1
+"JBI","scollo2018","advserse_events","Gemini","Not applicable","Yes",0
+"JBI","scollo2018","lessons_clear","Gemini","Yes","Yes",1
+"JBI","scollo2018","demographics","Claude","Yes","Yes",1
+"JBI","scollo2018","history","Claude","Yes","Unclear",0
+"JBI","scollo2018","clinical_condition","Claude","Yes","Yes",1
+"JBI","scollo2018","diagnostics","Claude","Yes","Yes",1
+"JBI","scollo2018","intervention","Claude","Yes","Yes",1
+"JBI","scollo2018","post_intervention","Claude","Yes","Yes",1
+"JBI","scollo2018","advserse_events","Claude","Not applicable","Yes",0
+"JBI","scollo2018","lessons_clear","Claude","Yes","Yes",1
+"JBI","tokoro1988","demographics","Sonar","Yes","Yes",1
+"JBI","tokoro1988","history","Sonar","Yes","Yes",1
+"JBI","tokoro1988","clinical_condition","Sonar","Yes","Yes",1
+"JBI","tokoro1988","diagnostics","Sonar","Yes","Yes",1
+"JBI","tokoro1988","intervention","Sonar","Yes","Yes",1
+"JBI","tokoro1988","post_intervention","Sonar","Yes","Yes",1
+"JBI","tokoro1988","advserse_events","Sonar","Not applicable","Yes",0
+"JBI","tokoro1988","lessons_clear","Sonar","Yes","Yes",1
+"JBI","tokoro1988","demographics","ChatGPT","Yes","Yes",1
+"JBI","tokoro1988","history","ChatGPT","Yes","Yes",1
+"JBI","tokoro1988","clinical_condition","ChatGPT","Yes","Yes",1
+"JBI","tokoro1988","diagnostics","ChatGPT","Yes","Yes",1
+"JBI","tokoro1988","intervention","ChatGPT","Yes","Yes",1
+"JBI","tokoro1988","post_intervention","ChatGPT","Yes","Yes",1
+"JBI","tokoro1988","advserse_events","ChatGPT","Not applicable","Yes",0
+"JBI","tokoro1988","lessons_clear","ChatGPT","Yes","Yes",1
+"JBI","tokoro1988","demographics","Gemini","Yes","Yes",1
+"JBI","tokoro1988","history","Gemini","Yes","Yes",1
+"JBI","tokoro1988","clinical_condition","Gemini","Yes","Yes",1
+"JBI","tokoro1988","diagnostics","Gemini","Yes","Yes",1
+"JBI","tokoro1988","intervention","Gemini","Yes","Yes",1
+"JBI","tokoro1988","post_intervention","Gemini","Yes","Yes",1
+"JBI","tokoro1988","advserse_events","Gemini","Not applicable","Yes",0
+"JBI","tokoro1988","lessons_clear","Gemini","Yes","Yes",1
+"JBI","tokoro1988","demographics","Claude","Yes","Yes",1
+"JBI","tokoro1988","history","Claude","Yes","Yes",1
+"JBI","tokoro1988","clinical_condition","Claude","Yes","Yes",1
+"JBI","tokoro1988","diagnostics","Claude","Yes","Yes",1
+"JBI","tokoro1988","intervention","Claude","Yes","Yes",1
+"JBI","tokoro1988","post_intervention","Claude","Yes","Yes",1
+"JBI","tokoro1988","advserse_events","Claude","Not applicable","Yes",0
+"JBI","tokoro1988","lessons_clear","Claude","Yes","Yes",1

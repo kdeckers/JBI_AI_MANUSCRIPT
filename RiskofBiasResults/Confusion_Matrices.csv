@@ -1,0 +1,101 @@
+"dataset","model","human_judgement","llm_judgement","n"
+"QUADAS-2","ChatGPT","Low","Low",29
+"QUADAS-2","ChatGPT","Low","High",2
+"QUADAS-2","ChatGPT","Low","Unclear",1
+"QUADAS-2","ChatGPT","High","Low",8
+"QUADAS-2","ChatGPT","High","High",12
+"QUADAS-2","ChatGPT","High","Unclear",1
+"QUADAS-2","ChatGPT","Unclear","Low",5
+"QUADAS-2","ChatGPT","Unclear","High",0
+"QUADAS-2","ChatGPT","Unclear","Unclear",6
+"QUADAS-2","Claude","Low","Low",13
+"QUADAS-2","Claude","Low","High",10
+"QUADAS-2","Claude","Low","Unclear",9
+"QUADAS-2","Claude","High","Low",4
+"QUADAS-2","Claude","High","High",15
+"QUADAS-2","Claude","High","Unclear",2
+"QUADAS-2","Claude","Unclear","Low",6
+"QUADAS-2","Claude","Unclear","High",1
+"QUADAS-2","Claude","Unclear","Unclear",4
+"QUADAS-2","Gemini","Low","Low",20
+"QUADAS-2","Gemini","Low","High",5
+"QUADAS-2","Gemini","Low","Unclear",7
+"QUADAS-2","Gemini","High","Low",5
+"QUADAS-2","Gemini","High","High",13
+"QUADAS-2","Gemini","High","Unclear",3
+"QUADAS-2","Gemini","Unclear","Low",5
+"QUADAS-2","Gemini","Unclear","High",0
+"QUADAS-2","Gemini","Unclear","Unclear",6
+"QUADAS-2","Sonar","Low","Low",20
+"QUADAS-2","Sonar","Low","High",3
+"QUADAS-2","Sonar","Low","Unclear",9
+"QUADAS-2","Sonar","High","Low",5
+"QUADAS-2","Sonar","High","High",11
+"QUADAS-2","Sonar","High","Unclear",5
+"QUADAS-2","Sonar","Unclear","Low",4
+"QUADAS-2","Sonar","Unclear","High",1
+"QUADAS-2","Sonar","Unclear","Unclear",6
+"JBI","ChatGPT","Yes","Yes",86
+"JBI","ChatGPT","Yes","No",1
+"JBI","ChatGPT","Yes","Unclear",3
+"JBI","ChatGPT","Yes","Not applicable",0
+"JBI","ChatGPT","No","Yes",2
+"JBI","ChatGPT","No","No",1
+"JBI","ChatGPT","No","Unclear",0
+"JBI","ChatGPT","No","Not applicable",0
+"JBI","ChatGPT","Unclear","Yes",0
+"JBI","ChatGPT","Unclear","No",0
+"JBI","ChatGPT","Unclear","Unclear",0
+"JBI","ChatGPT","Unclear","Not applicable",0
+"JBI","ChatGPT","Not applicable","Yes",12
+"JBI","ChatGPT","Not applicable","No",3
+"JBI","ChatGPT","Not applicable","Unclear",0
+"JBI","ChatGPT","Not applicable","Not applicable",4
+"JBI","Claude","Yes","Yes",80
+"JBI","Claude","Yes","No",3
+"JBI","Claude","Yes","Unclear",7
+"JBI","Claude","Yes","Not applicable",0
+"JBI","Claude","No","Yes",1
+"JBI","Claude","No","No",1
+"JBI","Claude","No","Unclear",1
+"JBI","Claude","No","Not applicable",0
+"JBI","Claude","Unclear","Yes",0
+"JBI","Claude","Unclear","No",0
+"JBI","Claude","Unclear","Unclear",0
+"JBI","Claude","Unclear","Not applicable",0
+"JBI","Claude","Not applicable","Yes",6
+"JBI","Claude","Not applicable","No",5
+"JBI","Claude","Not applicable","Unclear",0
+"JBI","Claude","Not applicable","Not applicable",8
+"JBI","Gemini","Yes","Yes",83
+"JBI","Gemini","Yes","No",7
+"JBI","Gemini","Yes","Unclear",0
+"JBI","Gemini","Yes","Not applicable",0
+"JBI","Gemini","No","Yes",2
+"JBI","Gemini","No","No",1
+"JBI","Gemini","No","Unclear",0
+"JBI","Gemini","No","Not applicable",0
+"JBI","Gemini","Unclear","Yes",0
+"JBI","Gemini","Unclear","No",0
+"JBI","Gemini","Unclear","Unclear",0
+"JBI","Gemini","Unclear","Not applicable",0
+"JBI","Gemini","Not applicable","Yes",5
+"JBI","Gemini","Not applicable","No",3
+"JBI","Gemini","Not applicable","Unclear",0
+"JBI","Gemini","Not applicable","Not applicable",11
+"JBI","Sonar","Yes","Yes",85
+"JBI","Sonar","Yes","No",1
+"JBI","Sonar","Yes","Unclear",4
+"JBI","Sonar","Yes","Not applicable",0
+"JBI","Sonar","No","Yes",2
+"JBI","Sonar","No","No",0
+"JBI","Sonar","No","Unclear",1
+"JBI","Sonar","No","Not applicable",0
+"JBI","Sonar","Unclear","Yes",0
+"JBI","Sonar","Unclear","No",0
+"JBI","Sonar","Unclear","Unclear",0
+"JBI","Sonar","Unclear","Not applicable",0
+"JBI","Sonar","Not applicable","Yes",13
+"JBI","Sonar","Not applicable","No",1
+"JBI","Sonar","Not applicable","Unclear",1
+"JBI","Sonar","Not applicable","Not applicable",4

@@ -1,0 +1,49 @@
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: correct ~ ai_platform * literature + variable_id + (1 | article_id)
+   Data: df
+Control: lme4::glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    980.8    1107.2    -467.4     934.8      1777 
+
+Scaled residuals: 
+     Min       1Q   Median       3Q      Max 
+-19.0861   0.0000   0.0985   0.3559   1.5376 
+
+Random effects:
+ Groups     Name        Variance Std.Dev.
+ article_id (Intercept) 0.2572   0.5072  
+Number of obs: 1800, groups:  article_id, 30
+
+Fixed effects:
+                                 Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                        0.4265     0.3137   1.360 0.173894    
+ai_platformGPT                     0.4218     0.3260   1.294 0.195702    
+ai_platformGemini                 -0.7739     0.2879  -2.688 0.007179 ** 
+ai_platformClaude                  2.6695     0.6380   4.184 2.86e-05 ***
+literatureCRD                     -0.8330     0.3487  -2.389 0.016893 *  
+variable_idage_range               0.5980     0.3028   1.975 0.048295 *  
+variable_idauthors                20.2114  2426.3553   0.008 0.993354    
+variable_idfemale_n                1.2066     0.3258   3.703 0.000213 ***
+variable_idfemale_percent          0.8567     0.3109   2.756 0.005855 ** 
+variable_idinclusion_period        2.4566     0.4339   5.662 1.50e-08 ***
+variable_idjournal                20.2381  2458.9565   0.008 0.993433    
+variable_idmale_n                  1.3372     0.3328   4.019 5.85e-05 ***
+variable_idmale_percent            0.9676     0.3151   3.071 0.002134 ** 
+variable_idstudy_country           4.6492     1.0491   4.432 9.36e-06 ***
+variable_idstudy_setting           0.5003     0.3003   1.666 0.095784 .  
+variable_idstudy_type             20.2137  2429.1413   0.008 0.993361    
+variable_idtitle                  20.2254  2443.3707   0.008 0.993395    
+variable_idtotal_patients          2.7770     0.4813   5.770 7.94e-09 ***
+variable_idyear                    4.6492     1.0491   4.432 9.36e-06 ***
+ai_platformGPT:literatureCRD       1.0310     0.4726   2.181 0.029154 *  
+ai_platformGemini:literatureCRD    0.7340     0.4017   1.827 0.067703 .  
+ai_platformClaude:literatureCRD   -1.2918     0.7208  -1.792 0.073123 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+SINGULAR FIT:
+[1] FALSE
+
+Adjusted contrast interpretations use model-specific baselines.

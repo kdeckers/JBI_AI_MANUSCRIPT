@@ -1,0 +1,49 @@
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: correct ~ ai_platform * literature + variable_type + (1 | article_id)
+   Data: df
+Control: lme4::glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+   3493.7    3562.0   -1735.8    3471.7      3677 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-5.3310  0.2353  0.3885  0.5301  1.1284 
+
+Random effects:
+ Groups     Name        Variance Std.Dev.
+ article_id (Intercept) 0.3525   0.5937  
+Number of obs: 3688, groups:  article_id, 30
+
+Fixed effects:
+                                Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                      1.08519    0.19417   5.589 2.29e-08 ***
+ai_platformGPT                   0.45792    0.18157   2.522   0.0117 *  
+ai_platformGemini               -0.27536    0.16577  -1.661   0.0967 .  
+ai_platformClaude                0.76350    0.19209   3.975 7.05e-05 ***
+literatureCRD                   -0.28755    0.27344  -1.052   0.2930    
+variable_typecategorical         1.00090    0.12477   8.022 1.04e-15 ***
+variable_typefree_text           0.72028    0.10616   6.785 1.16e-11 ***
+ai_platformGPT:literatureCRD    -0.05738    0.24458  -0.235   0.8145    
+ai_platformGemini:literatureCRD -0.01958    0.22399  -0.087   0.9303    
+ai_platformClaude:literatureCRD -0.19027    0.25570  -0.744   0.4568    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) a_pGPT a_pltG a_pltC ltrCRD vrbl_t vrbl__ a_GPT: a_G:CR
+a_pltfrmGPT -0.410                                                        
+a_pltfrmGmn -0.452  0.481                                                 
+a_pltfrmCld -0.386  0.418  0.454                                          
+literatrCRD -0.690  0.289  0.322  0.272                                   
+vrbl_typctg -0.095  0.010 -0.008  0.015 -0.037                            
+vrbl_typfr_ -0.097  0.009 -0.007  0.013 -0.066  0.247                     
+a_plGPT:CRD  0.303 -0.742 -0.357 -0.310 -0.395  0.000  0.002              
+a_pltfG:CRD  0.336 -0.356 -0.740 -0.336 -0.435 -0.002 -0.002  0.484       
+a_pltfC:CRD  0.289 -0.313 -0.341 -0.751 -0.377 -0.001  0.001  0.425  0.463
+
+SINGULAR FIT:
+[1] FALSE
+
+Adjusted contrast interpretations use model-specific baselines.

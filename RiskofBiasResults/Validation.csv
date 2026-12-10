@@ -1,0 +1,11 @@
+"dataset","reviewer","studies","domains","ratings"
+"JBI","ChatGPT",14,8,112
+"JBI","Claude",14,8,112
+"JBI","Gemini",14,8,112
+"JBI","Human",14,8,112
+"JBI","Sonar",14,8,112
+"QUADAS-2","ChatGPT",16,4,64
+"QUADAS-2","Claude",16,4,64
+"QUADAS-2","Gemini",16,4,64
+"QUADAS-2","Human",16,4,64
+"QUADAS-2","Sonar",16,4,64

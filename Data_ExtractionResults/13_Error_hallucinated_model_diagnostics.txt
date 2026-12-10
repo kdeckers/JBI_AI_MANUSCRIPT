@@ -1,0 +1,43 @@
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: error_flag ~ ai_platform + literature + variable_type + (1 |      article_id)
+   Data: df
+Control: lme4::glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    735.9     785.6    -360.0     719.9      3680 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-0.5007 -0.1901 -0.0759 -0.0515 23.5888 
+
+Random effects:
+ Groups     Name        Variance Std.Dev.
+ article_id (Intercept) 1.513    1.23    
+Number of obs: 3688, groups:  article_id, 30
+
+Fixed effects:
+                           Estimate Std. Error z value Pr(>|z|)    
+(Intercept)              -5.288e+00  5.692e-01  -9.290  < 2e-16 ***
+ai_platformGPT           -2.246e-01  3.362e-01  -0.668  0.50420    
+ai_platformGemini         2.712e-01  3.021e-01   0.898  0.36933    
+ai_platformClaude        -3.071e-07  3.192e-01   0.000  1.00000    
+literatureCRD             1.451e+00  6.117e-01   2.373  0.01766 *  
+variable_typecategorical -2.955e+00  1.014e+00  -2.913  0.00358 ** 
+variable_typefree_text    5.975e-01  2.303e-01   2.594  0.00948 ** 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) a_pGPT a_pltG a_pltC ltrCRD vrbl_t
+a_pltfrmGPT -0.263                                   
+a_pltfrmGmn -0.300  0.501                            
+a_pltfrmCld -0.280  0.475  0.528                     
+literatrCRD -0.717 -0.001  0.002  0.000              
+vrbl_typctg -0.033  0.001 -0.001  0.000 -0.015       
+vrbl_typfr_ -0.145 -0.002  0.004  0.000 -0.085  0.116
+
+SINGULAR FIT:
+[1] FALSE
+
+Adjusted contrast interpretations use model-specific baselines.
