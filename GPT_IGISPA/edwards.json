@@ -1,0 +1,37 @@
+{
+  "article_information": {
+    "title": "Renal ultrasound to evaluate for blunt renal trauma in children: A retrospective comparison to contrast enhanced CT imaging",
+    "authors": "Angelena Edwards; Matthew Hammer; Maddy Artunduaga; Craig Peters; Micah Jacobs; Bruce Schlomer",
+    "year": "2020",
+    "journal": "Journal of Pediatric Urology"
+  },
+  "study_information": {
+    "study_type": "Retrospective diagnostic test study (blinded retrospective comparison to CT)",
+    "setting": "Single center (University of Texas Southwestern; identified from a prospectively maintained institutional trauma database)",
+    "country": "United States",
+    "inclusion_period": "January 1, 2011–February 1, 2019"
+  },
+  "population": {
+    "total_patients": "76",
+    "inclusion_criteria": "All children <18 years of age evaluated for blunt abdominal trauma who had an initial CT scan after trauma available and dedicated, interpretable ultrasound images of the kidneys obtained either prior to CT scan or within two weeks of the initial CT scan.",
+    "exclusion_criteria": "Uninterpretable ultrasounds (limited abdominal ultrasounds with limited or no views of the kidneys) were excluded prior to reviewers viewing images.",
+    "age_mean_sd": "NR",
+    "age_range": "NR",
+    "male_n_percent": "NR",
+    "female_n_percent": "30 (39%)"
+  },
+  "diagnostic_test": {
+    "index_test": "Kidney ultrasound (interpreted by four blinded reviewers)",
+    "reference_standard": "Contrast-enhanced CT scan (gold standard)"
+  },
+  "outcomes": {
+    "true_positive": "NR",
+    "false_positive": "NR",
+    "true_negative": "NR",
+    "false_negative": "NR",
+    "sensitivity_percent": "NR",
+    "specificity_percent": "NR",
+    "ppv_percent": "NR",
+    "npv_percent": "NR"
+  }
+}

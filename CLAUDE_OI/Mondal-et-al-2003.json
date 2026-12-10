@@ -1,0 +1,48 @@
+{
+  "article_information": {
+    "title": "Osteogenesis Imperfecta with Bleeding Diathesis",
+    "authors": "Rakesh K. Mondal, Umang Mann, Mamta Sharma",
+    "year": "2003",
+    "journal": "Indian Journal of Pediatrics"
+  },
+  "study_information": {
+    "study_type": "Case report",
+    "setting": "Deen Dayal Upadhyaya Hospital, New Delhi",
+    "country": "India",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "NR",
+    "age_range": "10 years",
+    "male_n_percent": "1 (100%)",
+    "female_n_percent": "0 (0%)",
+    "genotypes": "NR",
+    "oi_classification_types": "Sillence Type IB"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Multiple long bone fractures; recurrent fractures",
+      "number": "At least 6 fractures (left femur at ages 3, 4, 6, 8, 9 years; left clavicle and left radius at 5 years)",
+      "location": "Left femur (recurrent), left clavicle, left radius",
+      "age_at_occurrence": "3, 4, 5, 6, 8, 9 years of age",
+      "mechanism": "NR (presumed minimal trauma given OI)"
+    },
+    "hematomas": {
+      "presence": "No",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }
+}

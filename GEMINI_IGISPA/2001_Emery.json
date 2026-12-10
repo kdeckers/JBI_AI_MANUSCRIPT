@@ -1,0 +1,37 @@
+{
+    "article_information": {
+        "title": "Absent Peritoneal Fluid on Screening Trauma Ultrasonography in Children: A Prospective Comparison With Computed Tomography",
+        "authors": "Emery KH, McAneney CM, Racadio JM, Johnson ND, Evora DK, Garcia VF",
+        "year": "2001",
+        "journal": "Journal of Pediatric Surgery"
+    },
+    "study_information": {
+        "study_type": "Prospective",
+        "setting": "Regional level 1 pediatric trauma center (Children's Hospital Medical Center, Cincinnati)",
+        "country": "USA",
+        "inclusion_period": "February 1, 1997 - June 30, 1998"
+    },
+    "population": {
+        "total_patients": "160",
+        "inclusion_criteria": "Hemodynamically stable pediatric trauma victims referred for abdominal CT",
+        "exclusion_criteria": "Inability to obtain consent",
+        "age_mean_sd": "9 years 5 months (Mean)",
+        "age_range": "1 month - 18 years",
+        "male_n_percent": "95 (59%)",
+        "female_n_percent": "65 (41%)"
+    },
+    "diagnostic_test": {
+        "index_test": "Screening sonography (FAST)",
+        "reference_standard": "CT"
+    },
+    "outcomes": {
+        "true_positive": "20",
+        "false_positive": "14",
+        "true_negative": "102",
+        "false_negative": "24",
+        "sensitivity_percent": "45",
+        "specificity_percent": "88",
+        "ppv_percent": "59",
+        "npv_percent": "81"
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "article_information": {
+        "title": "Chest x-ray vs. computed tomography of the chest in pediatric blunt trauma",
+        "authors": "Ugalde IT, Prater S, Cardenas-Turanzas M, Sanghani N, Mendez D, Peacock J, Guvernator G, Koerner C, Allukian M III",
+        "year": "2021",
+        "journal": "Journal of Pediatric Surgery"
+    },
+    "study_information": {
+        "study_type": "Retrospective",
+        "setting": "McGovern Medical School",
+        "country": "USA",
+        "inclusion_period": "2009-2015"
+    },
+    "population": {
+        "total_patients": "1235",
+        "inclusion_criteria": "Children (less than 18 years) who received a CXR and CCT",
+        "exclusion_criteria": "NR",
+        "age_mean_sd": "10.79 (SD 5.36)",
+        "age_range": "<18",
+        "male_n_percent": "743 (60%)",
+        "female_n_percent": "492 (40%)"
+    },
+    "diagnostic_test": {
+        "index_test": "Chest x-ray (CXR)",
+        "reference_standard": "CT of the chest (CCT)"
+    },
+    "outcomes": {
+        "true_positive": "NR",
+        "false_positive": "NR",
+        "true_negative": "NR",
+        "false_negative": "NR",
+        "sensitivity_percent": "57.9",
+        "specificity_percent": "90.2",
+        "ppv_percent": "93.1",
+        "npv_percent": "48.6"
+    }
+}

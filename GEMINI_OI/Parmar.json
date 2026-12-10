@@ -1,0 +1,47 @@
+{
+  "article_information": {
+    "title": "Epidural hematoma formation following trivial head trauma in a child with osteogenesis imperfecta",
+    "authors": "Chetan D. Parmar, Ajay K. Sinha, Caroline Hayhurst, Paul L. May, Donncha F. O'Brien",
+    "year": "2007",
+    "journal": "J Neurosurg Pediatrics"
+  },
+  "study_information": {
+    "study_type": "Case Report",
+    "setting": "Children's Hospital",
+    "country": "UK",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "14 months",
+    "age_range": "14 months",
+    "male_n_percent": "1 ( 100% )",
+    "female_n_percent": "0 ( 0% )",
+    "genotypes": "COL1A2 (c767G>T)",
+    "oi_classification_types": "Type I/III? (Implied severe)"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Skull fracture",
+      "number": "1",
+      "location": "Temporal bone",
+      "age_at_occurrence": "14 months",
+      "mechanism": "Fall"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Epidural Hematoma",
+      "number": "1",
+      "location": "Left frontotemporoparietal",
+      "age_at_occurrence": "14 months",
+      "mechanism": "Fall"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }

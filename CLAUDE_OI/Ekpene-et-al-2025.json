@@ -1,0 +1,48 @@
+{
+  "article_information": {
+    "title": "Spontaneous bilateral chronic subdural haematoma in an 8-month-old male with osteogenesis imperfecta: A case report",
+    "authors": "Ubong U. Ekpene, Enono E. Uduehe, Imoh Isobara, Ned Ndafia",
+    "year": "2025",
+    "journal": "Ibom Medical Journal"
+  },
+  "study_information": {
+    "study_type": "Case report",
+    "setting": "University of Uyo Teaching Hospital",
+    "country": "Nigeria",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "NR",
+    "age_range": "8 months",
+    "male_n_percent": "1 (100%)",
+    "female_n_percent": "0 (0%)",
+    "genotypes": "NR",
+    "oi_classification_types": "NR (clinical and radiological diagnosis of OI; specific type not explicitly stated)"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Healed long bone fractures; bilateral bowing of the tibia",
+      "number": "2 (healed left humeral fracture and right femoral fracture)",
+      "location": "Left humerus, right femur, bilateral tibia (bowing)",
+      "age_at_occurrence": "Approximately 5 months of age (fractured while being bathed, 3 months before presentation at 8 months)",
+      "mechanism": "Fractured while being bathed by the mother (minimal/no significant trauma)"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Bilateral frontoparietal chronic subdural haematoma (spontaneous)",
+      "number": "1 event (bilateral)",
+      "location": "Bilateral frontoparietal",
+      "age_at_occurrence": "Progressive from approximately 3 months of age; diagnosed at 8 months",
+      "mechanism": "Spontaneous; no history of head trauma"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }
+}

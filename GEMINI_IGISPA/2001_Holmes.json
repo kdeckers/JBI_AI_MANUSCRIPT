@@ -1,0 +1,37 @@
+{
+    "article_information": {
+        "title": "Prevalence and Importance of Pneumothoraces Visualized on Abdominal Computed Tomographic Scan in Children with Blunt Trauma",
+        "authors": "Holmes JF, Brant WE, Bogren HG, London KL, Kuppermann N",
+        "year": "2001",
+        "journal": "Journal of Trauma"
+    },
+    "study_information": {
+        "study_type": "Prospective observational cohort",
+        "setting": "Level I trauma center (UC Davis)",
+        "country": "USA",
+        "inclusion_period": "28-month period"
+    },
+    "population": {
+        "total_patients": "538",
+        "inclusion_criteria": "Children <16 years with blunt trauma undergoing both abdominal CT scan and chest radiography",
+        "exclusion_criteria": "NR",
+        "age_mean_sd": "NR",
+        "age_range": "<16 years",
+        "male_n_percent": "NR",
+        "female_n_percent": "NR"
+    },
+    "diagnostic_test": {
+        "index_test": "Chest Radiography",
+        "reference_standard": "Abdominal CT"
+    },
+    "outcomes": {
+        "true_positive": "9",
+        "false_positive": "NR",
+        "true_negative": "NR",
+        "false_negative": "11",
+        "sensitivity_percent": "45",
+        "specificity_percent": "NR",
+        "ppv_percent": "NR",
+        "npv_percent": "NR"
+    }
+}

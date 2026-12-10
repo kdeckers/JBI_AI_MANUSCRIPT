@@ -1,0 +1,47 @@
+{
+    "article_information": {
+      "title": "Retinal Hemorrhages in Type I Osteogenesis Imperfecta after Minor Trauma",
+      "authors": "Anuradha Ganesh, Carole Jenny, Jennifer Geyer, Michelle Shouldice, Alex V. Levin",
+      "year": "2004",
+      "journal": "Ophthalmology"
+    },
+    "study_information": {
+      "study_type": "Observational case series",
+      "setting": "Multicenter (The Hospital for Sick Children Toronto, Hasbro Children's Hospital, St. Joseph's Hospital Child Abuse Assessment Center)",
+      "country": "Canada, USA",
+      "inclusion_period": "NR"
+    },
+    "population": {
+      "total_patients": "3",
+      "age_mean_sd": "NR",
+      "age_range": "7-18 months",
+      "male_n_percent": "2 (67%)",
+      "female_n_percent": "1 (33%)",
+      "genotypes": "COL1A1 pathogenic mutation (Patient 1); NR for others",
+      "oi_classification_types": "Type I (all 3 patients)"
+    },
+    "outcomes": {
+      "fractures": {
+        "presence": "Yes",
+        "type": "Stress fractures, healed fractures, rib fractures",
+        "number": "Multiple in Patient 1 (femoral, tibial, ulnar, left tibia); healed fractures in Patient 2 (femur, posterior rib); normal skeletal survey in Patient 3",
+        "location": "Femur, tibia, ulna, ribs",
+        "age_at_occurrence": "Prior to and at presentation",
+        "mechanism": "Prior stress fractures; Patient 2 had a fall from bed"
+      },
+      "hematomas": {
+        "presence": "Yes",
+        "type": "Subdural hematoma (all 3); skull fracture (Patient 2); chronic subdural effusions (Patient 2)",
+        "number": "3 patients with subdural hematomas",
+        "location": "Left subdural (Patient 1); bilateral subdural with parietal skull fracture (Patient 2); subdural over convexities and falx (Patient 3)",
+        "age_at_occurrence": "18 months, 7 months, 12 months",
+        "mechanism": "Fall from bed (Patients 1, 2); fall down 4 steps (Patient 3)"
+      },
+      "retinal_hemorrhage": {
+        "presence": "Yes",
+        "type": "Flame-shaped, dot-blot, preretinal, vitreous, intraretinal hemorrhages",
+        "number": "All 3 patients affected",
+        "location": "Patient 1: Multiple peripapillary and posterior pole (right eye), punctate macular (left eye); Patient 2: Vitreous and intraretinal both eyes; Patient 3: Scattered intraretinal bilateral posterior pole",
+        "age_at_occurrence": "18 months, 7 months, 12 months",
+        "mechanism": "Minor trauma - short falls"
+      }

@@ -1,0 +1,47 @@
+{
+    "article_information": {
+      "title": "Ocular Findings in Osteogenesis Imperfecta Congenita",
+      "authors": "Chi Chao Chan, W. Richard Green, Zenaida C. de la Cruz, Argye Hillis",
+      "year": "1982",
+      "journal": "Archives of Ophthalmology"
+    },
+    "study_information": {
+      "study_type": "Case series (histopathologic study)",
+      "setting": "Eye Pathology Laboratory, Wilmer Ophthalmological Institute, The Johns Hopkins Medical Institutions",
+      "country": "USA",
+      "inclusion_period": "NR"
+    },
+    "population": {
+      "total_patients": "4",
+      "age_mean_sd": "NR",
+      "age_range": "Stillborn to 1 day (gestational ages 31-39 weeks)",
+      "male_n_percent": "4 (100%)",
+      "female_n_percent": "0 (0%)",
+      "genotypes": "NR",
+      "oi_classification_types": "Osteogenesis imperfecta congenita (all 4 cases)"
+    },
+    "outcomes": {
+      "fractures": {
+        "presence": "Yes",
+        "type": "Multiple long bone and rib fractures",
+        "number": "Innumerable/multiple in all 4 cases",
+        "location": "Long bones, ribs, extremities",
+        "age_at_occurrence": "In utero/at birth",
+        "mechanism": "NR (congenital)"
+      },
+      "hematomas": {
+        "presence": "Yes",
+        "type": "Subdural, epidural, subarachnoid hemorrhages",
+        "number": "3 of 4 cases had intracranial hemorrhages",
+        "location": "Intracranial (subdural, epidural, subarachnoid); intrathecal",
+        "age_at_occurrence": "At birth/perinatal",
+        "mechanism": "Birth trauma"
+      },
+      "retinal_hemorrhage": {
+        "presence": "NR",
+        "type": "NR",
+        "number": "NR",
+        "location": "NR",
+        "age_at_occurrence": "NR",
+        "mechanism": "NR"
+      }

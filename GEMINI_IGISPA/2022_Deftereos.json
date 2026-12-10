@@ -1,0 +1,37 @@
+{
+    "article_information": {
+        "title": "Role of Contrast Enhanced Ultrasound (CEUS) in the Paediatric Population with Blunt Abdominal Trauma: A Prospective Study",
+        "authors": "Deftereos SP, Foutzitzi S, Skarentzos K, Aggelidou M, Oikonomou P, Kambouri K",
+        "year": "2022",
+        "journal": "Maedica - a Journal of Clinical Medicine"
+    },
+    "study_information": {
+        "study_type": "Prospective",
+        "setting": "University Hospital of Alexandroupolis",
+        "country": "Greece",
+        "inclusion_period": "January 2012 - January 2020"
+    },
+    "population": {
+        "total_patients": "27",
+        "inclusion_criteria": "Children up to 14-year-old admitted for referred BAT and had positive clinical, laboratory and/or US findings",
+        "exclusion_criteria": "NR",
+        "age_mean_sd": "10.93 +/- 2.9",
+        "age_range": "4-14",
+        "male_n_percent": "17 (63%)",
+        "female_n_percent": "10 (37%)"
+    },
+    "diagnostic_test": {
+        "index_test": "CEUS",
+        "reference_standard": "CECT"
+    },
+    "outcomes": {
+        "true_positive": "8",
+        "false_positive": "0",
+        "true_negative": "19",
+        "false_negative": "0",
+        "sensitivity_percent": "100",
+        "specificity_percent": "100",
+        "ppv_percent": "100",
+        "npv_percent": "100"
+    }
+}

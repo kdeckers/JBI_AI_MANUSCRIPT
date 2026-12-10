@@ -1,0 +1,48 @@
+{
+  "article_information": {
+    "title": "Arachnoid cyst and chronic subdural haematoma in a child with osteogenesis imperfecta type III resulting from the substitution of glycine 1006 by alanine in the pro alpha2(I) chain of type I procollagen",
+    "authors": "W G Cole, T P Lam",
+    "year": "1996",
+    "journal": "Journal of Medical Genetics"
+  },
+  "study_information": {
+    "study_type": "Case report",
+    "setting": "The Hospital for Sick Children, Toronto",
+    "country": "Canada",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "NR",
+    "age_range": "Birth to 3 years (last reviewed at 3 years of age)",
+    "male_n_percent": "1 (100%)",
+    "female_n_percent": "0 (0%)",
+    "genotypes": "COL1A2 (heterozygous G-3287 to C transversion; Gly1006Ala substitution in exon 49)",
+    "oi_classification_types": "Type III"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Multiple fresh and healing fractures of long bones; few rib fractures; metaphyseal fractures",
+      "number": "Multiple (not precisely quantified)",
+      "location": "All long bones (femora, tibiae, forearm); ribs; femoral shafts and metaphyses",
+      "age_at_occurrence": "At birth and recurrent with normal handling",
+      "mechanism": "Birth (congenital); normal handling of the baby"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Bilateral chronic subdural haematomata; arachnoid cyst (right Sylvian fissure)",
+      "number": "Bilateral subdural haematomata + 1 arachnoid cyst",
+      "location": "Bilateral subdural; right Sylvian fissure (arachnoid cyst)",
+      "age_at_occurrence": "Progressive enlargement between 3 and 4.5 months of age",
+      "mechanism": "Subdural collections probably result of perinatal skull trauma; arachnoid cyst probably developmental in origin"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }
+}

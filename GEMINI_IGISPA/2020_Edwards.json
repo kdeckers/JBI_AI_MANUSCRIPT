@@ -1,0 +1,37 @@
+{
+    "article_information": {
+        "title": "Renal ultrasound to evaluate for blunt renal trauma in children: A retrospective comparison to contrast enhanced CT imaging",
+        "authors": "Edwards A, Hammer M, Artunduaga M, Peters C, Jacobs M, Schlomer B",
+        "year": "2020",
+        "journal": "Journal of Pediatric Urology"
+    },
+    "study_information": {
+        "study_type": "Retrospective",
+        "setting": "Children's Health Medical Center Dallas",
+        "country": "USA",
+        "inclusion_period": "Jan 1, 2011 - Feb 1, 2019"
+    },
+    "population": {
+        "total_patients": "76",
+        "inclusion_criteria": "Children <18 evaluated for BAT who had CT scan and ultrasound",
+        "exclusion_criteria": "Uninterpretable ultrasounds",
+        "age_mean_sd": "Median 9.4",
+        "age_range": "IQR 6.1-13.5",
+        "male_n_percent": "46 (61%)",
+        "female_n_percent": "30 (39%)"
+    },
+    "diagnostic_test": {
+        "index_test": "Renal ultrasound",
+        "reference_standard": "CT"
+    },
+    "outcomes": {
+        "true_positive": "NR",
+        "false_positive": "NR",
+        "true_negative": "NR",
+        "false_negative": "NR",
+        "sensitivity_percent": "79-100",
+        "specificity_percent": "NR",
+        "ppv_percent": "NR",
+        "npv_percent": "97-100"
+    }
+}

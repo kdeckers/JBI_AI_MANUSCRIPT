@@ -1,0 +1,47 @@
+{
+  "article_information": {
+    "title": "Ventriculosubgaleal shunt placement for hydrocephalus in osteogenesis imperfecta with novel compound heterozygous CRTAP variants",
+    "authors": "Shintaro Nakamura, Kyosuke Ibi, Hiroyuki Tanaka, et al.",
+    "year": "2024",
+    "journal": "Human Genome Variation"
+  },
+  "study_information": {
+    "study_type": "Case Report",
+    "setting": "University Hospital",
+    "country": "Japan",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "Newborn",
+    "age_range": "Newborn - 18 months",
+    "male_n_percent": "0 ( 0% )",
+    "female_n_percent": "1 ( 100% )",
+    "genotypes": "CRTAP",
+    "oi_classification_types": "Type III"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Fractures",
+      "number": "Multiple",
+      "location": "Ribs, long bones, skull",
+      "age_at_occurrence": "Prenatal / Perinatal",
+      "mechanism": "Birth trauma / Spontaneous"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Chronic Subdural Hematoma",
+      "number": "2",
+      "location": "Posterior cranial fossa, temporal",
+      "age_at_occurrence": "Perinatal",
+      "mechanism": "Birth trauma (presumed)"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }

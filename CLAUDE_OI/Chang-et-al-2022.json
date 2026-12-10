@@ -1,0 +1,48 @@
+{
+  "article_information": {
+    "title": "Osteogenesis Imperfecta: Multidisciplinary and Goal-Centered Care",
+    "authors": "Bryston Chang, Sarah Keating, Michel Mikhael, Jina Lim",
+    "year": "2022",
+    "journal": "AJP Reports"
+  },
+  "study_information": {
+    "study_type": "Case report",
+    "setting": "Referral hospital NICU / Children's Hospital of Orange County (CHOC)",
+    "country": "United States",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "NR",
+    "age_range": "Preterm (35-week gestation); died from respiratory failure (age at death not precisely stated, approximately 6 weeks of life)",
+    "male_n_percent": "0 (0%)",
+    "female_n_percent": "1 (100%)",
+    "genotypes": "COL1A2 (pathogenic variant)",
+    "oi_classification_types": "Type III (presumptive diagnosis)"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Innumerable bilateral fractures throughout the entire skeletal system; bowing deformities of bilateral femurs, tibia, and fibula; rib and clavicle deformities",
+      "number": "Innumerable",
+      "location": "Bilateral femurs, tibia, fibula, ribs, clavicles, entire skeletal system",
+      "age_at_occurrence": "At birth / prenatal",
+      "mechanism": "Bone fragility due to OI; no trauma described"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Left germinal matrix hemorrhage; focus of increased echogenicity in right parietal occipital white matter (possible hemorrhage or white matter injury)",
+      "number": "2 foci described",
+      "location": "Left germinal matrix; right parietal occipital white matter",
+      "age_at_occurrence": "Detected on cranial ultrasound after transfer (day 12 of life)",
+      "mechanism": "NR"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }
+}

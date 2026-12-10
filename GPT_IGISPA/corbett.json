@@ -1,0 +1,62 @@
+{
+"article_information": {
+"title": "ED Evaluation of the Pediatric Trauma Patient by Ultrasonography ",
+​
+"authors": "Stephen W. Corbett; H. Gibbs Andrews; Ellen M. Baker; William G. Jones ",
+​
+"year": "2000 ",
+​
+"journal": "American Journal of Emergency Medicine "
+​
+},
+"study_information": {
+"study_type": "Prospective convenience sample ",
+​
+"setting": "Emergency department of a level I trauma center (750-bed university medical center in southern California); pediatric trauma patients managed jointly by ED and pediatric trauma surgery staffs ",
+​
+"country": "United States ",
+​
+"inclusion_period": "June 1995 to February 1996 "
+​
+},
+"population": {
+"total_patients": "47 ",
+​
+"inclusion_criteria": "Pediatric trauma patients (<18 years) presenting to the ED with pediatric trauma service consultation requested and a designated ultrasonographer available; group under analysis included those who also underwent abdominal/pelvic CT and/or laparotomy to verify presence/absence of free intraperitoneal fluid ",
+​
+"exclusion_criteria": "Age ≥18 years; minor trauma not felt to require trauma service evaluation; patients for whom a designated ultrasonographer was not available; incomplete data preventing analysis; one additional patient excluded because DPL preceded ultrasound and CT examination ",
+​
+"age_mean_sd": "NR (median 9 years; interquartile range 5–13 years) ",
+​
+"age_range": "NR ",
+​
+"male_n_percent": "NR ",
+​
+"female_n_percent": "NR "
+​
+},
+"diagnostic_test": {
+"index_test": "Bedside ultrasound examination performed by emergency physicians during the secondary survey to detect free fluid in the abdominal cavity ",
+​
+"reference_standard": "Computed tomography (CT) of the abdomen/pelvis and/or laparotomy (gold standards to verify presence/absence of free fluid); CT considered positive if free fluid recorded in radiologist interpretation, laparotomy considered positive if free fluid noted in operative note "
+​
+},
+"outcomes": {
+"true_positive": "9 ",
+​
+"false_positive": "1 ",
+​
+"true_negative": "34 ",
+​
+"false_negative": "3 ",
+​
+"sensitivity_percent": "75% ",
+​
+"specificity_percent": "97% ",
+​
+"ppv_percent": "90% ",
+​
+"npv_percent": "92% "
+​
+}
+}

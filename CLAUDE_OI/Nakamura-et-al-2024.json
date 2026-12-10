@@ -1,0 +1,48 @@
+{
+  "article_information": {
+    "title": "Ventriculosubgaleal shunt placement for hydrocephalus in osteogenesis imperfecta with novel compound heterozygous CRTAP variants",
+    "authors": "Shintaro Nakamura, Kyosuke Ibi, Hiroyuki Tanaka, Hirokazu Takami, Keita Okada, Nao Takasugi, Motohiro Kato, Naoto Takahashi, Takanobu Inoue",
+    "year": "2024",
+    "journal": "Human Genome Variation"
+  },
+  "study_information": {
+    "study_type": "Case report (data report)",
+    "setting": "The University of Tokyo",
+    "country": "Japan",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "NR",
+    "age_range": "Birth (38 weeks gestation); last follow-up at 18 months of age",
+    "male_n_percent": "0 (0%)",
+    "female_n_percent": "1 (100%)",
+    "genotypes": "CRTAP (compound heterozygous: c.241G>T, p.(Glu81*) from father; c.923-2_932del from mother)",
+    "oi_classification_types": "Type III (Sillence classification)"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Deformities and fractures of ribs and long bones (prenatal); selective shortening of humeri and femora; Wormian bones in skull",
+      "number": "Multiple (not precisely quantified)",
+      "location": "Ribs, long bones, humeri, femora",
+      "age_at_occurrence": "Prenatal (detected at 31 weeks gestation) and at birth",
+      "mechanism": "Congenital / in utero; also bleeding from long bone fractures postnatally requiring DIC therapy"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Chronic subdural hematoma in posterior cranial fossa and right temporal region",
+      "number": "2 locations (posterior cranial fossa and right temporal region)",
+      "location": "Posterior cranial fossa; right temporal region",
+      "age_at_occurrence": "Detected on Day 25 (presumably occurred during delivery)",
+      "mechanism": "Presumably occurred during delivery (breech vaginal delivery)"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }
+}

@@ -1,0 +1,62 @@
+{
+"article_information": {
+"title": "Preliminary Experience With Focused Abdominal Sonography for Trauma (FAST) in Children: Is It Useful? ",
+​
+"authors": "K.H. Mutabagani; B.D. Coley; N. Zumberge; D.W. McCarthy; G.E. Besner; D.A. Caniano; D.R. Cooney ",
+​
+"year": "1999 ",
+​
+"journal": "Journal of Pediatric Surgery "
+​
+},
+"study_information": {
+"study_type": "Prospective study (prospectively screened with FAST) ",
+​
+"setting": "Level I pediatric trauma center (The Children's Hospital, Columbus, Ohio; FAST performed in the radiology department by staff pediatric radiologists) ",
+​
+"country": "United States ",
+​
+"inclusion_period": "NR "
+​
+},
+"population": {
+"total_patients": "46 ",
+​
+"inclusion_criteria": "Children evaluated by the trauma team were included if they were to undergo an abdominal CT for suspected intraabdominal injury; hemodynamically stable children evaluated for suspected intraabdominal injury were prospectively screened with FAST ",
+​
+"exclusion_criteria": "NR ",
+​
+"age_mean_sd": "Mean age, 8 years (SD NR) ",
+​
+"age_range": "15 months to 18 years ",
+​
+"male_n_percent": "29 (NR%) ",
+​
+"female_n_percent": "17 (NR%) "
+​
+},
+"diagnostic_test": {
+"index_test": "Focused abdominal sonography for trauma (FAST), real-time sonography at four sites; positive if free fluid identified in any of four sites ",
+​
+"reference_standard": "Abdominal computed tomography (CT) with intravenous contrast only (all patients underwent CT as control) "
+​
+},
+"outcomes": {
+"true_positive": "4 ",
+​
+"false_positive": "0 ",
+​
+"true_negative": "33 ",
+​
+"false_negative": "9 ",
+​
+"sensitivity_percent": "0.3 (30%) ",
+​
+"specificity_percent": "1.0 (100%) ",
+​
+"ppv_percent": "NR ",
+​
+"npv_percent": "NR "
+​
+}
+}

@@ -1,0 +1,47 @@
+{
+  "article_information": {
+    "title": "The phenotypic features of osteogenesis imperfecta resulting from a mutation of the carboxyl-terminal proalpha1(I) propeptide...",
+    "authors": "W G Cole, C W Chow, J F Bateman, D O Sillence",
+    "year": "1996",
+    "journal": "J Med Genet"
+  },
+  "study_information": {
+    "study_type": "Case Report",
+    "setting": "Research Institute",
+    "country": "Australia / Canada",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "Newborn",
+    "age_range": "Newborn",
+    "male_n_percent": "1 ( 100% )",
+    "female_n_percent": "0 ( 0% )",
+    "genotypes": "COL1A1 (Trp94Cys)",
+    "oi_classification_types": "Type II (Lethal)"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Long bones, skull, ribs",
+      "number": "Numerous",
+      "location": "Limbs, skull, ribs",
+      "age_at_occurrence": "Perinatal",
+      "mechanism": "NR"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Subdural, Subarachnoid",
+      "number": "Multiple",
+      "location": "Intracranial",
+      "age_at_occurrence": "Perinatal",
+      "mechanism": "NR"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }

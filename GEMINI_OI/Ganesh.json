@@ -1,0 +1,47 @@
+{
+  "article_information": {
+    "title": "Retinal Hemorrhages in Type I Osteogenesis Imperfecta after Minor Trauma",
+    "authors": "Anuradha Ganesh, Carole Jenny, Jennifer Geyer, Michelle Shouldice, Alex V. Levin",
+    "year": "2004",
+    "journal": "Ophthalmology"
+  },
+  "study_information": {
+    "study_type": "Case Series",
+    "setting": "Multiple (International)",
+    "country": "Canada / USA",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "3",
+    "age_mean_sd": "NR",
+    "age_range": "Infant/Child",
+    "male_n_percent": "NR",
+    "female_n_percent": "NR",
+    "genotypes": "NR",
+    "oi_classification_types": "Type I"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Skull fracture (Pt 2)",
+      "number": "1",
+      "location": "Parietal",
+      "age_at_occurrence": "NR",
+      "mechanism": "Short fall"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Subdural Hematoma",
+      "number": "3",
+      "location": "Intracranial",
+      "age_at_occurrence": "Infancy",
+      "mechanism": "Short fall / Minor trauma"
+    },
+    "retinal_hemorrhage": {
+      "presence": "Yes",
+      "type": "Retinal Hemorrhages",
+      "number": "3",
+      "location": "Bilateral / Left eye",
+      "age_at_occurrence": "Infancy",
+      "mechanism": "Short fall"
+    }

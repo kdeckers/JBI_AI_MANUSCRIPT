@@ -1,0 +1,47 @@
+{
+    "article_information": {
+      "title": "Epidural hematoma formation following trivial head trauma in a child with osteogenesis imperfecta",
+      "authors": "Chetan D. Parmar, Ajay K. Sinha, Caroline Hayhurst, Paul L. May, Donncha F. O'Brien",
+      "year": "2007",
+      "journal": "Journal of Neurosurgery: Pediatrics"
+    },
+    "study_information": {
+      "study_type": "Case report",
+      "setting": "Single center, Royal Liverpool Children's Hospital",
+      "country": "United Kingdom",
+      "inclusion_period": "NR (single case)"
+    },
+    "population": {
+      "total_patients": "1",
+      "age_mean_sd": "NR",
+      "age_range": "14 months",
+      "male_n_percent": "1 (100%)",
+      "female_n_percent": "0 (0%)",
+      "genotypes": "COL1A2 exon 16 - c767G\u2192T, pG256V missense mutation",
+      "oi_classification_types": "OI (type not specified; consistent with Types II or IV based on similar mutations)"
+    },
+    "outcomes": {
+      "fractures": {
+        "presence": "Yes",
+        "type": "Spiral fracture, vertebral fractures, rib fractures, temporal bone fracture",
+        "number": "Multiple (at 5 months: right femur spiral fracture, T-9, T-10, T-12, L-1 vertebrae, 7th and 9th right ribs; at 14 months: temporal bone fracture)",
+        "location": "Right femur, thoracic and lumbar vertebrae, posterior ribs, temporal bone",
+        "age_at_occurrence": "5 months (skeletal); 14 months (skull)",
+        "mechanism": "NR for skeletal; trivial fall (backward while standing) for skull fracture"
+      },
+      "hematomas": {
+        "presence": "Yes",
+        "type": "Epidural hematoma",
+        "number": "1",
+        "location": "Left frontotemporoparietal",
+        "age_at_occurrence": "14 months",
+        "mechanism": "Trivial fall - fell backward while trying to stand up, struck head on carpeted floor"
+      },
+      "retinal_hemorrhage": {
+        "presence": "NR",
+        "type": "NR",
+        "number": "NR",
+        "location": "NR",
+        "age_at_occurrence": "NR",
+        "mechanism": "NR"
+      }

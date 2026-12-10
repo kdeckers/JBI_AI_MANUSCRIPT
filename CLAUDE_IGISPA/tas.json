@@ -1,0 +1,37 @@
+{
+  "article_information": {
+    "title": "The efficacy of ultrasonography in hemodynamically stable children with blunt abdominal trauma: a prospective comparison with computed tomography",
+    "authors": "Fikret Taş, Canan Ceran, Mehmet H. Atalar, Sema Bulut, Bilge Selbeş, A. Oktay Işık",
+    "year": "2004",
+    "journal": "European Journal of Radiology"
+  },
+  "study_information": {
+    "study_type": "Prospective",
+    "setting": "Single center (Cumhuriyet University, Faculty of Medicine)",
+    "country": "Turkey",
+    "inclusion_period": "1997 to 2001"
+  },
+  "population": {
+    "total_patients": "96",
+    "inclusion_criteria": "Children younger than 16 years with blunt abdominal trauma who were hemodynamically stable and suspected to have intraabdominal injury, with injury detected by CT and/or US",
+    "exclusion_criteria": "Children with normal radiologic findings on both CT and US",
+    "age_mean_sd": "9 years (SD NR)",
+    "age_range": "0 to 16 years",
+    "male_n_percent": "75 (78.2%)",
+    "female_n_percent": "21 (21.8%)"
+  },
+  "diagnostic_test": {
+    "index_test": "Ultrasonography (complete abdominal US with 3.5–5–7.5 MHz probes)",
+    "reference_standard": "CT (abdominopelvic spiral CT with IV and oral contrast)"
+  },
+  "outcomes": {
+    "true_positive": "74 (for free fluid)",
+    "false_positive": "0 (for free fluid)",
+    "true_negative": "14 (for free fluid)",
+    "false_negative": "8 (for free fluid)",
+    "sensitivity_percent": "90.2 (for free fluid)",
+    "specificity_percent": "100 (for free fluid)",
+    "ppv_percent": "100 (for free fluid)",
+    "npv_percent": "63.6 (for free fluid)"
+  }
+}

@@ -1,0 +1,47 @@
+{
+    "article_information": {
+      "title": "Ventriculosubgaleal shunt placement for hydrocephalus in osteogenesis imperfecta with novel compound heterozygous CRTAP variants",
+      "authors": "Shintaro Nakamura, Kyosuke Ibi, Hiroyuki Tanaka, Hirokazu Takami, Keita Okada, Nao Takasugi, Motohiro Kato, Naoto Takahashi, Takanobu Inoue",
+      "year": "2024",
+      "journal": "Human Genome Variation"
+    },
+    "study_information": {
+      "study_type": "Case report (data report)",
+      "setting": "Single center, The University of Tokyo",
+      "country": "Japan",
+      "inclusion_period": "NR (single case)"
+    },
+    "population": {
+      "total_patients": "1",
+      "age_mean_sd": "NR",
+      "age_range": "Birth to 18 months (follow-up)",
+      "male_n_percent": "0 (0%)",
+      "female_n_percent": "1 (100%)",
+      "genotypes": "CRTAP compound heterozygous: c.241G>T, p.(Glu81*) and c.923-2_932del",
+      "oi_classification_types": "Type III (Sillence classification)"
+    },
+    "outcomes": {
+      "fractures": {
+        "presence": "Yes",
+        "type": "Deformities and fractures of ribs and long bones",
+        "number": "Numerous",
+        "location": "Ribs, long bones (humeri and femora selectively shortened)",
+        "age_at_occurrence": "In utero/at birth",
+        "mechanism": "Congenital; bleeding from long bone fractures noted"
+      },
+      "hematomas": {
+        "presence": "Yes",
+        "type": "Chronic subdural hematoma",
+        "number": "NR (bilateral involvement - posterior fossa and right temporal)",
+        "location": "Posterior cranial fossa, right temporal region",
+        "age_at_occurrence": "Day 25 (detected)",
+        "mechanism": "Presumably occurred during delivery"
+      },
+      "retinal_hemorrhage": {
+        "presence": "NR",
+        "type": "NR",
+        "number": "NR",
+        "location": "NR",
+        "age_at_occurrence": "NR",
+        "mechanism": "NR"
+      }

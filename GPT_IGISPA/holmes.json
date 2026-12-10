@@ -1,0 +1,62 @@
+{
+"article_information": {
+"title": "Prevalence and Importance of Pneumothoraces Visualized on Abdominal Computed Tomographic Scan in Children with Blunt Trauma ",
+​
+"authors": "James F. Holmes; William E. Brant; Hugo G. Bogren; Keri L. London; Nathan Kuppermann ",
+​
+"year": "2001 ",
+​
+"journal": "The Journal of Trauma: Injury, Infection, and Critical Care "
+​
+},
+"study_information": {
+"study_type": "Prospective observational cohort study ",
+​
+"setting": "Emergency department of a Level I trauma center ",
+​
+"country": "United States ",
+​
+"inclusion_period": "28-month period (dates NR) "
+​
+},
+"population": {
+"total_patients": "538 ",
+​
+"inclusion_criteria": "Pediatric blunt trauma patients younger than 16 years old undergoing abdominal CT scan for evaluation of possible intra-abdominal injury while in the ED, enrolled if they underwent both abdominal CT scan and plain chest radiography during ED evaluation ",
+​
+"exclusion_criteria": "NR ",
+​
+"age_mean_sd": "7.4 ± 4.7 years ",
+​
+"age_range": "NR ",
+​
+"male_n_percent": "NR ",
+​
+"female_n_percent": "NR "
+​
+},
+"diagnostic_test": {
+"index_test": "Initial supine anteroposterior chest radiography for identification of pneumothorax ",
+​
+"reference_standard": "Abdominal CT scan interpretation for pneumothorax by a single masked faculty radiologist "
+​
+},
+"outcomes": {
+"true_positive": "9 ",
+​
+"false_positive": "NR ",
+​
+"true_negative": "NR ",
+​
+"false_negative": "11 ",
+​
+"sensitivity_percent": "45% ",
+​
+"specificity_percent": "NR ",
+​
+"ppv_percent": "NR ",
+​
+"npv_percent": "NR "
+​
+}
+}

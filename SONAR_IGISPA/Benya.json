@@ -1,0 +1,36 @@
+{
+"article_information": {
+"title": "Abdominal Sonography in Examination of Children with Blunt Abdominal Trauma",
+"authors": "Ellen C. Benya, Jennifer E. Lim-Dunham, Orlando Landrum, Mindy Statter",
+"year": "2000",
+"journal": "American Journal of Roentgenology (AJR)"
+},
+"study_information": {
+"study_type": "prospective",
+"setting": "single center",
+"country": "USA",
+"inclusion_period": "October 1996 to October 1997"
+},
+"population": {
+"total_patients": "51",
+"inclusion_criteria": "children with blunt abdominal injuries examined with abdominal CT after initial surgical evaluation",
+"exclusion_criteria": "hemodynamically unstable requiring emergent surgery",
+"age_mean_sd": "NR",
+"age_range": "2 weeks to 16 years (mean, 6 years and 7 months)",
+"male_n_percent": "35 (69%)",
+"female_n_percent": "16 (31%)"
+},
+"diagnostic_test": {
+"index_test": "abdominal sonography",
+"reference_standard": "CT"
+},
+"outcomes": {
+"true_positive": "NR",
+"false_positive": "NR",
+"true_negative": "NR",
+"false_negative": "NR",
+"sensitivity_percent": "64.7-70.6% (complete sonography for fluid and organ injury)",
+"specificity_percent": "70.6-79.4%",
+"ppv_percent": "NR",
+"npv_percent": "81.8-82.8%"
+}

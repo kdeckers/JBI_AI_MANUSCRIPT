@@ -1,0 +1,47 @@
+{
+  "article_information": {
+    "title": "Osteogenesis Imperfecta Type III With Intracranial Hemorrhage and Brachydactyly Associated With Mutations in Exon 49 of COL1A2",
+    "authors": "Eissa Faqeih, Peter Roughley, Francis H. Glorieux, Frank Rauch",
+    "year": "2008",
+    "journal": "Am J Med Genet Part A"
+  },
+  "study_information": {
+    "study_type": "Case Series",
+    "setting": "Shriners Hospital",
+    "country": "Canada",
+    "inclusion_period": "5 years (cohort)"
+  },
+  "population": {
+    "total_patients": "3",
+    "age_mean_sd": "13 years (approx)",
+    "age_range": "7 - 17 years",
+    "male_n_percent": "1 ( 33% )",
+    "female_n_percent": "2 ( 67% )",
+    "genotypes": "COL1A2 (Exon 49)",
+    "oi_classification_types": "Type III"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Brachydactyly, Fractures",
+      "number": "Multiple",
+      "location": "Limbs",
+      "age_at_occurrence": "NR",
+      "mechanism": "Minimal trauma"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Subdural Hematoma",
+      "number": "3",
+      "location": "Intracranial",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }

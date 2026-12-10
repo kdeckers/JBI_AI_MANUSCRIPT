@@ -1,0 +1,62 @@
+{
+"article_information": {
+"title": "Abdominal Sonography in Examination of Children with Blunt Abdominal Trauma ",
+​
+"authors": "Ellen C. Benya; Jennifer E. Lim-Dunham; Orlando Landrum; Mindy Statter ",
+​
+"year": "2000 ",
+​
+"journal": "AJR (American Journal of Roentgenology) "
+​
+},
+"study_information": {
+"study_type": "Prospective study (51 consecutive children prospectively examined with sonography) ",
+​
+"setting": "Single-center pediatric hospital setting; children underwent abdominal CT after initial surgical evaluation, and sonography was performed by pediatric radiologist/sonographer (two children had outside CT before transfer) ",
+​
+"country": "United States ",
+​
+"inclusion_period": "October 1996 to October 1997 "
+​
+},
+"population": {
+"total_patients": "51 ",
+​
+"inclusion_criteria": "Children with blunt abdominal injuries requiring abdominal CT after initial surgical evaluation; only hemodynamically stable children not requiring emergent surgery were invited to participate ",
+​
+"exclusion_criteria": "NR ",
+​
+"age_mean_sd": "Mean 6 years 7 months (SD NR) ",
+​
+"age_range": "2 weeks to 16 years ",
+​
+"male_n_percent": "35 (NR%) ",
+​
+"female_n_percent": "16 (NR%) "
+​
+},
+"diagnostic_test": {
+"index_test": "Abdominal sonography (assessed as limited evaluation for intraabdominal fluid alone, and complete evaluation for fluid plus solid organ injury) ",
+​
+"reference_standard": "Abdominal CT (CT used as the truth standard; CT considered abnormal if fluid and/or organ injury identified) "
+​
+},
+"outcomes": {
+"true_positive": "NR ",
+​
+"false_positive": "NR ",
+​
+"true_negative": "NR ",
+​
+"false_negative": "NR ",
+​
+"sensitivity_percent": "Limited (fluid only): observer 1 = 58.8%, observer 2 = 47.1%; Complete (fluid + organ injury): observer 1 = 64.7%, observer 2 = 70.6% ",
+​
+"specificity_percent": "Limited (fluid only): observer 1 = 79.4%, observer 2 = 79.4%; Complete (fluid + organ injury): observer 1 = 79.4%, observer 2 = 70.6% ",
+​
+"ppv_percent": "NR ",
+​
+"npv_percent": "Limited (fluid only): observer 1 = 79.4%, observer 2 = 75.0%; Complete (fluid + organ injury): observer 1 = 81.8%, observer 2 = 82.8% "
+​
+}
+}

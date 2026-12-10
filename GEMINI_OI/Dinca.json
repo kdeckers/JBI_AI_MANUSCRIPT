@@ -1,0 +1,47 @@
+{
+  "article_information": {
+    "title": "Beware of Osteogenesis Imperfecta Subdural Hematoma in a 10-Year-Old Child With Minor Head Trauma",
+    "authors": "Eduard B. Dinca, Romain Carron",
+    "year": "2019",
+    "journal": "J Nerv Ment Dis"
+  },
+  "study_information": {
+    "study_type": "Case Report",
+    "setting": "University Hospital",
+    "country": "France",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "10 years",
+    "age_range": "10 years",
+    "male_n_percent": "1 ( 100% )",
+    "female_n_percent": "0 ( 0% )",
+    "genotypes": "NR",
+    "oi_classification_types": "Type I"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Long bone fractures",
+      "number": "5",
+      "location": "Inferior limbs",
+      "age_at_occurrence": "Past 5 years",
+      "mechanism": "NR"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Subacute Subdural Hematoma",
+      "number": "1",
+      "location": "Left hemisphere",
+      "age_at_occurrence": "10 years",
+      "mechanism": "Minor head trauma (fall from toboggan)"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }

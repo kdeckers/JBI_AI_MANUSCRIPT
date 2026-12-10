@@ -1,0 +1,37 @@
+{
+  "article_information": {
+    "title": "Focused assessment with sonography for trauma in children after blunt abdominal trauma: A multi-institutional analysis",
+    "authors": "Bennett W. Calder; Adam M. Vogel; Jingwen Zhang; Patrick D. Mauldin; Eunice Y. Huang; Kate B. Savoie; Matthew T. Santore; KuoJen Tsao; Tiffany G. Ostovar-Kermani; Richard A. Falcone; M. Sidney Dassinger; John Recicar; Jeffrey H. Haynes; Martin L. Blakely; Robert T. Russell; Bindi J. Naik-Mathuria; Shawn D. St Peter; David P. Mooney; Chinwendu Onwubiko; Jeffrey S. Upperman; Jessica A. Zagory; Christian J. Streck",
+    "year": "2017",
+    "journal": "Journal of Trauma and Acute Care Surgery"
+  },
+  "study_information": {
+    "study_type": "Prospective multi-institutional study (secondary analysis)",
+    "setting": "Multicenter (14 Level I pediatric trauma centers)",
+    "country": "United States",
+    "inclusion_period": "1-year period concluding in July 2015"
+  },
+  "population": {
+    "total_patients": "2188",
+    "inclusion_criteria": "Patients less than 16 years of age with mechanism of blunt abdominal trauma (BAT) enrolled prospectively at 14 Level I pediatric trauma centers.",
+    "exclusion_criteria": "Presentation >6 hours after injury; abdominal CT imaging before arrival to the pediatric trauma center; isolated head or extremity mechanism of injury; same level fall; penetrating/burn/hanging mechanism.",
+    "age_mean_sd": "7.8 ± 4.6 years",
+    "age_range": "NR",
+    "male_n_percent": "NR",
+    "female_n_percent": "NR"
+  },
+  "diagnostic_test": {
+    "index_test": "FAST (focused assessment with sonography for trauma)",
+    "reference_standard": "Computed tomography (CT) and/or intraoperative findings (gold standard)"
+  },
+  "outcomes": {
+    "true_positive": "27",
+    "false_positive": "21",
+    "true_negative": "222",
+    "false_negative": "70",
+    "sensitivity_percent": "27.8",
+    "specificity_percent": "91.4",
+    "ppv_percent": "56.2",
+    "npv_percent": "76.0"
+  }
+}

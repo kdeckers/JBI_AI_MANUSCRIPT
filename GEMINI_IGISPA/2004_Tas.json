@@ -1,0 +1,37 @@
+{
+    "article_information": {
+        "title": "The efficacy of ultrasonography in hemodynamically stable children with blunt abdominal trauma: a prospective comparison with computed tomography",
+        "authors": "Tas F, Ceran C, Atalar MH, Bulut S, Selbes B, Isik AO",
+        "year": "2004",
+        "journal": "European Journal of Radiology"
+    },
+    "study_information": {
+        "study_type": "Prospective",
+        "setting": "Cumhuriyet University",
+        "country": "Turkey",
+        "inclusion_period": "1997-2001"
+    },
+    "population": {
+        "total_patients": "96",
+        "inclusion_criteria": "Children <16 with BAT admitted to ED",
+        "exclusion_criteria": "NR",
+        "age_mean_sd": "NR",
+        "age_range": "<16",
+        "male_n_percent": "NR",
+        "female_n_percent": "NR"
+    },
+    "diagnostic_test": {
+        "index_test": "US",
+        "reference_standard": "CT"
+    },
+    "outcomes": {
+        "true_positive": "74",
+        "false_positive": "0",
+        "true_negative": "14",
+        "false_negative": "8",
+        "sensitivity_percent": "90.2",
+        "specificity_percent": "100",
+        "ppv_percent": "100",
+        "npv_percent": "63.6"
+    }
+}

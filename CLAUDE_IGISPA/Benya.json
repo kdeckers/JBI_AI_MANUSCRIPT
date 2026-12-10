@@ -1,0 +1,37 @@
+{
+  "article_information": {
+    "title": "Abdominal Sonography in Examination of Children with Blunt Abdominal Trauma",
+    "authors": "Ellen C. Benya, Jennifer E. Lim-Dunham, Orlando Landrum, Mindy Statter",
+    "year": "2000",
+    "journal": "AJR American Journal of Roentgenology"
+  },
+  "study_information": {
+    "study_type": "Prospective",
+    "setting": "Single center, tertiary care (University of Chicago Children's Hospital)",
+    "country": "USA",
+    "inclusion_period": "October 1996 to October 1997"
+  },
+  "population": {
+    "total_patients": "51",
+    "inclusion_criteria": "Children with blunt abdominal injuries examined with abdominal CT after initial surgical evaluation who were hemodynamically stable and did not require emergent surgery",
+    "exclusion_criteria": "Hemodynamically unstable children requiring emergent surgery",
+    "age_mean_sd": "6 years 7 months (SD NR)",
+    "age_range": "2 weeks to 16 years",
+    "male_n_percent": "35 (68.6%)",
+    "female_n_percent": "16 (31.4%)"
+  },
+  "diagnostic_test": {
+    "index_test": "Abdominal sonography (complete: fluid and organ injury assessment)",
+    "reference_standard": "CT (abdominal/pelvic CT with IV contrast)"
+  },
+  "outcomes": {
+    "true_positive": "NR",
+    "false_positive": "NR",
+    "true_negative": "NR",
+    "false_negative": "NR",
+    "sensitivity_percent": "Observer 1: 64.7 (fluid+organ), 58.8 (fluid only); Observer 2: 70.6 (fluid+organ), 47.1 (fluid only)",
+    "specificity_percent": "Observer 1: 79.4 (fluid+organ), 79.4 (fluid only); Observer 2: 70.6 (fluid+organ), 79.4 (fluid only)",
+    "ppv_percent": "NR",
+    "npv_percent": "Observer 1: 81.8 (fluid+organ), 79.4 (fluid only); Observer 2: 82.8 (fluid+organ), 75.0 (fluid only)"
+  }
+}

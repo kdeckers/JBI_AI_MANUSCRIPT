@@ -1,0 +1,47 @@
+{
+  "article_information": {
+    "title": "Osteogenesis Imperfecta: Multidisciplinary and Goal-Centered Care",
+    "authors": "Bryston Chang, Sarah Keating, Michel Mikhael, Jina Lim",
+    "year": "2022",
+    "journal": "AJP Rep"
+  },
+  "study_information": {
+    "study_type": "Case Report",
+    "setting": "University Hospital",
+    "country": "USA",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "Newborn",
+    "age_range": "Premature (35 weeks)",
+    "male_n_percent": "0 ( 0% )",
+    "female_n_percent": "1 ( 100% )",
+    "genotypes": "NR",
+    "oi_classification_types": "Type III"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Skeletal dysplasia",
+      "number": "NR",
+      "location": "Ribs, skull (implied)",
+      "age_at_occurrence": "Prenatal/Perinatal",
+      "mechanism": "NR"
+    },
+    "hematomas": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }

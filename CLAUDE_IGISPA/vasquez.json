@@ -1,0 +1,37 @@
+{
+  "article_information": {
+    "title": "Lung ultrasound for detecting pneumothorax in injured children: preliminary experience at a community-based Level II pediatric trauma center",
+    "authors": "Donald G. Vasquez, Gina M. Berg, Serge G. Srour, Kamran Ali",
+    "year": "2020",
+    "journal": "Pediatric Radiology"
+  },
+  "study_information": {
+    "study_type": "Retrospective",
+    "setting": "Single center, community-based Level II pediatric trauma center",
+    "country": "USA",
+    "inclusion_period": "May 1, 2016 to September 21, 2017"
+  },
+  "population": {
+    "total_patients": "226 (with confirmatory exams)",
+    "inclusion_criteria": "Children ages 0–17 years from trauma registry who received lung US as extension of FAST and had confirmatory chest radiography or CT",
+    "exclusion_criteria": "No lung US/FAST assessment, incomplete data, no confirmatory chest radiography or CT scans",
+    "age_mean_sd": "Mean 10.08 years (SD 5.6)",
+    "age_range": "0–17 years",
+    "male_n_percent": "135 (59.7%)",
+    "female_n_percent": "91 (40.3%)"
+  },
+  "diagnostic_test": {
+    "index_test": "Lung ultrasound (single-point anterior exam as extension of FAST)",
+    "reference_standard": "Chest radiography or CT scan"
+  },
+  "outcomes": {
+    "true_positive": "5",
+    "false_positive": "3",
+    "true_negative": "212",
+    "false_negative": "6",
+    "sensitivity_percent": "45.5% (95% CI 16.8–76.6%)",
+    "specificity_percent": "98.6% (95% CI 96.0–99.7%)",
+    "ppv_percent": "62.5% (95% CI 31.3–85.9%)",
+    "npv_percent": "97.3% (95% CI 95.4–98.4%)"
+  }
+}

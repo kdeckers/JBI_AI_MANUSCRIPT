@@ -1,0 +1,47 @@
+{
+    "article_information": {
+      "title": "Bilateral giant retinal tears in Osteogenesis Imperfecta",
+      "authors": "Paolo Scollo, Martin Paul Snead, Allan James Richards, Rebecca Pollitt, Catherine DeVile",
+      "year": "2018",
+      "journal": "BMC Medical Genetics"
+    },
+    "study_information": {
+      "study_type": "Case report",
+      "setting": "Single center, Addenbrooke's Hospital, Cambridge University NHS Foundation Trust",
+      "country": "United Kingdom",
+      "inclusion_period": "NR (single case)"
+    },
+    "population": {
+      "total_patients": "1",
+      "age_mean_sd": "NR",
+      "age_range": "9 years",
+      "male_n_percent": "1 (100%)",
+      "female_n_percent": "0 (0%)",
+      "genotypes": "P3H1 (LEPRE1) gene - homozygous c.1914+1G>A splice site mutation",
+      "oi_classification_types": "Type VIII (severe OI; recessive)"
+    },
+    "outcomes": {
+      "fractures": {
+        "presence": "Yes",
+        "type": "Multiple fractures",
+        "number": "Multiple (history)",
+        "location": "NR (described as history of multiple fractures)",
+        "age_at_occurrence": "Throughout childhood",
+        "mechanism": "OI-related fragility"
+      },
+      "hematomas": {
+        "presence": "NR",
+        "type": "NR",
+        "number": "NR",
+        "location": "NR",
+        "age_at_occurrence": "NR",
+        "mechanism": "NR"
+      },
+      "retinal_hemorrhage": {
+        "presence": "No (retinal tears, not hemorrhage)",
+        "type": "NR",
+        "number": "NR",
+        "location": "NR",
+        "age_at_occurrence": "NR",
+        "mechanism": "NR"
+      }

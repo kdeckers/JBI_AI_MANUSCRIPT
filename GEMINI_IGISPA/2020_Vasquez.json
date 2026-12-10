@@ -1,0 +1,37 @@
+{
+    "article_information": {
+        "title": "Lung ultrasound for detecting pneumothorax in injured children: preliminary experience at a community-based Level II pediatric trauma center",
+        "authors": "Vasquez DG, Berg GM, Srour SG, Ali K",
+        "year": "2020",
+        "journal": "Pediatric Radiology"
+    },
+    "study_information": {
+        "study_type": "Retrospective",
+        "setting": "Level II pediatric trauma center (Wesley Medical Center)",
+        "country": "USA",
+        "inclusion_period": "May 1, 2016 - Sept. 21, 2017"
+    },
+    "population": {
+        "total_patients": "226",
+        "inclusion_criteria": "Children (0-17 years) identified in trauma registry who received lung US",
+        "exclusion_criteria": "No confirmatory exams",
+        "age_mean_sd": "9.4 (SD 5.8)",
+        "age_range": "0-17",
+        "male_n_percent": "135 (59.7%)",
+        "female_n_percent": "91 (40.3%)"
+    },
+    "diagnostic_test": {
+        "index_test": "Lung ultrasound",
+        "reference_standard": "Chest radiography or CT"
+    },
+    "outcomes": {
+        "true_positive": "5",
+        "false_positive": "NR",
+        "true_negative": "NR",
+        "false_negative": "6",
+        "sensitivity_percent": "45.5",
+        "specificity_percent": "98.6",
+        "ppv_percent": "NR",
+        "npv_percent": "NR"
+    }
+}

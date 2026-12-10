@@ -1,0 +1,49 @@
+{
+  "article_information": {
+    "title": "Epidural hematoma formation following trivial head trauma in a child with osteogenesis imperfecta",
+    "authors": "Chetan D. Parmar, Ajay K. Sinha, Caroline Hayhurst, Paul L. May, Donncha F. O'Brien",
+    "year": "2007",
+    "journal": "Journal of Neurosurgery: Pediatrics"
+  },
+  "study_information": {
+    "study_type": "Case report",
+    "setting": "Royal Liverpool Children's Hospital (Alder Hey), Liverpool",
+    "country": "United Kingdom",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "NR",
+    "age_range": "14 months",
+    "male_n_percent": "1 (100%)",
+    "female_n_percent": "0 (0%)",
+    "genotypes": "COL1A2 (heterozygous missense mutation c767G>T, pG256V at exon 16)",
+    "oi_classification_types": "OI (type not explicitly stated; consistent with OI based on genetic analysis)"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Temporal bone fracture overlying EDH; prior skeletal injuries (which initially led to suspicion of NAI and foster care placement)",
+      "number": "NR (prior skeletal injuries mentioned; 1 skull fracture at time of EDH)",
+      "location": "Temporal bone (skull); prior skeletal injuries (sites not specified)",
+      "age_at_occurrence": "14 months (skull fracture); prior skeletal injuries occurred several months before",
+      "mechanism": "Trivial fall: fell backward while trying to stand up and struck head on carpeted floor"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Extensive left-sided frontotemporoparietal epidural hematoma",
+      "number": "1",
+      "location": "Left frontotemporoparietal",
+      "age_at_occurrence": "14 months",
+      "mechanism": "Trivial fall backward onto carpeted floor while trying to stand up"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }
+  }
+}

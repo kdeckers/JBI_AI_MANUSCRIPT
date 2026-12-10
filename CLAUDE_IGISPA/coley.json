@@ -1,0 +1,37 @@
+{
+  "article_information": {
+    "title": "Focused Abdominal Sonography for Trauma (FAST) in Children with Blunt Abdominal Trauma",
+    "authors": "Brian D. Coley, Khaled H. Mutabagani, Lisa C. Martin, Nicholas Zumberge, Donald R. Cooney, Donna A. Caniano, Gail E. Besner, Jonathan I. Groner, William E. Shiels II",
+    "year": "2000",
+    "journal": "The Journal of Trauma: Injury, Infection, and Critical Care"
+  },
+  "study_information": {
+    "study_type": "Prospective",
+    "setting": "Single center, Level I pediatric trauma center (Columbus Children's Hospital)",
+    "country": "USA",
+    "inclusion_period": "July 1997 to August 1998"
+  },
+  "population": {
+    "total_patients": "107",
+    "inclusion_criteria": "Hemodynamically stable pediatric patients suffering blunt abdominal trauma who required CT for evaluation of potential injury based on surgical team leader's clinical judgment",
+    "exclusion_criteria": "Hemodynamically unstable patients requiring immediate operative intervention",
+    "age_mean_sd": "95 ± 51 months",
+    "age_range": "2–216 months",
+    "male_n_percent": "68 (63.6%)",
+    "female_n_percent": "39 (36.4%)"
+  },
+  "diagnostic_test": {
+    "index_test": "FAST (focused abdominal sonography for trauma)",
+    "reference_standard": "CT (abdominal spiral CT with IV contrast)"
+  },
+  "outcomes": {
+    "true_positive": "12",
+    "false_positive": "2",
+    "true_negative": "NR",
+    "false_negative": "20",
+    "sensitivity_percent": "55",
+    "specificity_percent": "83",
+    "ppv_percent": "86",
+    "npv_percent": "50"
+  }
+}

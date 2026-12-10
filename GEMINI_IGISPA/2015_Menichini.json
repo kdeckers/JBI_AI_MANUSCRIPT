@@ -1,0 +1,37 @@
+{
+    "article_information": {
+        "title": "Accuracy of CEUS in the identification and characterization of traumatic solid organ lesions in children: a retrospective comparison with baseline US and CE-MDCT",
+        "authors": "Menichini G, Sessa B, Trinci M, Galluzzo M, Miele V",
+        "year": "2015",
+        "journal": "Radiologia Medica"
+    },
+    "study_information": {
+        "study_type": "Retrospective",
+        "setting": "S. Camillo Hospital, Rome",
+        "country": "Italy",
+        "inclusion_period": "October 2012 - October 2013"
+    },
+    "population": {
+        "total_patients": "73",
+        "inclusion_criteria": "Male or female, aged 0-16, hemodynamically stable patients with a history of minor blunt abdominal trauma",
+        "exclusion_criteria": "Adulthood, hemodynamical instability, history of major trauma",
+        "age_mean_sd": "8.7 +/- 2.8",
+        "age_range": "0-16",
+        "male_n_percent": "51 (70%)",
+        "female_n_percent": "22 (30%)"
+    },
+    "diagnostic_test": {
+        "index_test": "CEUS",
+        "reference_standard": "MDCT"
+    },
+    "outcomes": {
+        "true_positive": "67",
+        "false_positive": "0",
+        "true_negative": "6",
+        "false_negative": "0",
+        "sensitivity_percent": "100",
+        "specificity_percent": "100",
+        "ppv_percent": "100",
+        "npv_percent": "100"
+    }
+}

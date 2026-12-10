@@ -1,0 +1,47 @@
+{
+  "article_information": {
+    "title": "Ocular Findings in Osteogenesis Imperfecta Congenita",
+    "authors": "Chi Chao Chan, W. Richard Green, Zenaida C. de la Cruz, Argye Hillis",
+    "year": "1982",
+    "journal": "Arch Ophthalmol"
+  },
+  "study_information": {
+    "study_type": "Case Series",
+    "setting": "Tertiary hospital",
+    "country": "USA",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "4",
+    "age_mean_sd": "Newborn/Stillborn",
+    "age_range": "Stillborn - 1 day",
+    "male_n_percent": "4 ( 100% )",
+    "female_n_percent": "0 ( 0% )",
+    "genotypes": "NR",
+    "oi_classification_types": "Congenita (Type II equivalent)"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Long bones, ribs",
+      "number": "Multiple",
+      "location": "Extremities, ribs",
+      "age_at_occurrence": "In utero / Perinatal",
+      "mechanism": "NR"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Subdural, Epidural, Subarachnoid",
+      "number": "3",
+      "location": "Intracranial",
+      "age_at_occurrence": "Perinatal",
+      "mechanism": "Birth trauma"
+    },
+    "retinal_hemorrhage": {
+      "presence": "Yes",
+      "type": "Focal retinal hemorrhages",
+      "number": "1",
+      "location": "Retina",
+      "age_at_occurrence": "Perinatal",
+      "mechanism": "NR"
+    }

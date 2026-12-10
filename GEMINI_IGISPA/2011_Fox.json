@@ -1,0 +1,37 @@
+{
+    "article_information": {
+        "title": "Test Characteristics of Focused Assessment of Sonography for Trauma for Clinically Significant Abdominal Free Fluid in Pediatric Blunt Abdominal Trauma",
+        "authors": "Fox JC, Boysen M, Gharahbaghian L, Cusick S, Ahmed SS, Anderson CL, Lekawa M, Langdorf MI",
+        "year": "2011",
+        "journal": "Academic Emergency Medicine"
+    },
+    "study_information": {
+        "study_type": "Prospective observational",
+        "setting": "University of California at Irvine",
+        "country": "USA",
+        "inclusion_period": "2004-2007"
+    },
+    "population": {
+        "total_patients": "357",
+        "inclusion_criteria": "Consecutive children (0-17 years) who required trauma team activation for BAT",
+        "exclusion_criteria": "NR",
+        "age_mean_sd": "NR",
+        "age_range": "0-17",
+        "male_n_percent": "NR",
+        "female_n_percent": "NR"
+    },
+    "diagnostic_test": {
+        "index_test": "FAST",
+        "reference_standard": "CT or surgery"
+    },
+    "outcomes": {
+        "true_positive": "12",
+        "false_positive": "13",
+        "true_negative": "321",
+        "false_negative": "11",
+        "sensitivity_percent": "52",
+        "specificity_percent": "96",
+        "ppv_percent": "48",
+        "npv_percent": "97"
+    }
+}

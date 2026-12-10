@@ -1,0 +1,47 @@
+{
+  "article_information": {
+    "title": "Infantile Chronic Subdural Hematoma with Local Protrusion of the Skull in a Case of Osteogenesis Imperfecta",
+    "authors": "Kazuhiko Tokoro, Fumoto Nakajima, Akira Yamataki",
+    "year": "1988",
+    "journal": "Neurosurgery"
+  },
+  "study_information": {
+    "study_type": "Case Report",
+    "setting": "Hospital",
+    "country": "Japan",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "Newborn",
+    "age_range": "Newborn - 2 years",
+    "male_n_percent": "0 ( 0% )",
+    "female_n_percent": "1 ( 100% )",
+    "genotypes": "NR",
+    "oi_classification_types": "Type I"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Skull fracture, Femur fractures",
+      "number": "3",
+      "location": "Left parietal, both femurs",
+      "age_at_occurrence": "Birth / Day 22",
+      "mechanism": "Birth trauma / Spontaneous"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Subdural Hematoma",
+      "number": "1",
+      "location": "Left parietal",
+      "age_at_occurrence": "Birth (acute) -> Chronic",
+      "mechanism": "Birth trauma"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }

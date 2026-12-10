@@ -1,0 +1,49 @@
+{
+  "article_information": {
+    "title": "Osteogenesis Imperfecta Type III With Intracranial Hemorrhage and Brachydactyly Associated With Mutations in Exon 49 of COL1A2",
+    "authors": "Eissa Faqeih, Peter Roughley, Francis H. Glorieux, Frank Rauch",
+    "year": "2009",
+    "journal": "American Journal of Medical Genetics Part A"
+  },
+  "study_information": {
+    "study_type": "Case series (clinical report)",
+    "setting": "Shriners Hospital for Children, Montreal (single center; part of a cohort of ~400 OI patients examined over the past 5 years)",
+    "country": "Canada",
+    "inclusion_period": "Past 5 years (relative to 2008 publication)"
+  },
+  "population": {
+    "total_patients": "3",
+    "age_mean_sd": "NR",
+    "age_range": "7 to 17 years (at last follow-up: Patient 1: 17 years, Patient 2: 15 years, Patient 3: 6.8 years)",
+    "male_n_percent": "1 (33%)",
+    "female_n_percent": "2 (67%)",
+    "genotypes": "COL1A2 exon 49 glycine mutations: Patient 1: Gly1090Asp; Patient 2: Gly1096Ala (same patient as Cole and Lam 1996); Patient 3: Gly1099Arg",
+    "oi_classification_types": "Type III (all 3 patients)"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Multiple fractures of ribs and long bones (all patients); Patient 1 had >30 fractures in 1 year",
+      "number": "Multiple (Patient 1: >30 in one year; Patients 2 and 3: multiple at birth and ongoing)",
+      "location": "Ribs, long bones, upper and lower extremities (all patients)",
+      "age_at_occurrence": "At birth (Patients 1, 2, 3) and recurrent throughout childhood",
+      "mechanism": "Minimal trauma / bone fragility"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Patient 1: left parietal subdural hematoma; Patient 2: bilateral subdural hematoma and arachnoid cyst; Patient 3: epidural hematoma",
+      "number": "3 patients, 3 events",
+      "location": "Patient 1: left parietal; Patient 2: bilateral subdural + arachnoid cyst; Patient 3: epidural",
+      "age_at_occurrence": "Patient 1: 15 years; Patient 2: 4 months; Patient 3: 6.5 years",
+      "mechanism": "Patient 1: no history of preceding trauma; Patient 2: NR (detected at 4 months); Patient 3: fell from wheelchair"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }
+  }
+}

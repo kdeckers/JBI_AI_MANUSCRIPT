@@ -1,0 +1,48 @@
+{
+  "article_information": {
+    "title": "Bilateral giant retinal tears in Osteogenesis Imperfecta",
+    "authors": "Paolo Scollo, Martin Paul Snead, Allan James Richards, Rebecca Pollitt, Catherine DeVile",
+    "year": "2018",
+    "journal": "BMC Medical Genetics"
+  },
+  "study_information": {
+    "study_type": "Case report",
+    "setting": "Vitreoretinal Service, Addenbrooke's Hospital, Cambridge University NHS Foundation Trust",
+    "country": "United Kingdom",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "NR",
+    "age_range": "9 years (at presentation with retinal detachment); genetic analysis at age 2 years",
+    "male_n_percent": "1 (100%)",
+    "female_n_percent": "0 (0%)",
+    "genotypes": "P3H1 (LEPRE1) gene (homozygous c.1914+1G>A splice site mutation in intron 13); parents first cousins and heterozygous for same mutation. No causative change in COL1A1 or COL1A2.",
+    "oi_classification_types": "Type VIII (recessive OI; severe form with multiple fractures, small stature, skull deformities)"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Multiple fractures (history of multiple fractures mentioned)",
+      "number": "Multiple (not precisely quantified)",
+      "location": "NR (described as multiple fractures generally)",
+      "age_at_occurrence": "NR (previous history)",
+      "mechanism": "NR"
+    },
+    "hematomas": {
+      "presence": "No",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    },
+    "retinal_hemorrhage": {
+      "presence": "No (retinal tears/detachment, not hemorrhage)",
+      "type": "Bilateral giant retinal tears (GRT) with retinal detachments; right macula-off RD with GRT and C3 PVR; left 180-degree GRT with macula-sparing RD",
+      "number": "Bilateral (2 eyes)",
+      "location": "Right eye: GRT 6-10 o'clock with inferior PVR; Left eye: GRT 1-7 o'clock",
+      "age_at_occurrence": "9 years (right eye loss of vision of unknown duration)",
+      "mechanism": "Pathological posterior vitreous detachment attributed to collagen abnormalities (P3H1 mutation affecting collagen types I, II, and V)"
+    }
+}

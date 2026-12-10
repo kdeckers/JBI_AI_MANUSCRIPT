@@ -1,0 +1,37 @@
+{
+    "article_information": {
+        "title": "Focused assessment with sonography for trauma in children after blunt abdominal trauma: A multi-institutional analysis",
+        "authors": "Calder BW, Vogel AM, Zhang J, Mauldin PD, Huang EY, Savoie KB, Santore MT, Tsao K, Ostovar-Kermani TG, Falcone RA, Dassinger MS, Recicar J, Haynes JH, Blakely ML, Russell RT, Naik-Mathuria BJ, St Peter SD, Mooney DP, Onwubiko C, Upperman JS, Zagory JA, Streck CJ",
+        "year": "2017",
+        "journal": "Journal of Trauma and Acute Care Surgery"
+    },
+    "study_information": {
+        "study_type": "Prospective",
+        "setting": "14 Level I pediatric trauma centers",
+        "country": "USA",
+        "inclusion_period": "1-year"
+    },
+    "population": {
+        "total_patients": "340",
+        "inclusion_criteria": "Children younger than 16 years after BAT",
+        "exclusion_criteria": "NR",
+        "age_mean_sd": "7.8 +/- 4.6",
+        "age_range": "<16",
+        "male_n_percent": "NR",
+        "female_n_percent": "NR"
+    },
+    "diagnostic_test": {
+        "index_test": "FAST",
+        "reference_standard": "CT"
+    },
+    "outcomes": {
+        "true_positive": "27",
+        "false_positive": "21",
+        "true_negative": "222",
+        "false_negative": "70",
+        "sensitivity_percent": "27.8",
+        "specificity_percent": "91.4",
+        "ppv_percent": "56.2",
+        "npv_percent": "76.0"
+    }
+}

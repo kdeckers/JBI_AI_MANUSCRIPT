@@ -1,0 +1,37 @@
+{
+  "article_information": {
+    "title": "Pediatric chest CT after trauma: impact on surgical and clinical management",
+    "authors": "Rina P. Patel; Marta Hernanz-Schulman; Melissa A. Hilmes; Chang Yu; Jackie Ray; J. Herman Kan",
+    "year": "2010",
+    "journal": "Pediatric Radiology"
+  },
+  "study_information": {
+    "study_type": "Retrospective study",
+    "setting": "Single center (level 1 trauma center at a free-standing urban tertiary care children’s hospital)",
+    "country": "United States",
+    "inclusion_period": "September 2006–March 2008"
+  },
+  "population": {
+    "total_patients": "235",
+    "inclusion_criteria": "Age ≤18 years; referred for full trauma CT (chest, abdomen and pelvis); had chest radiography performed within 24 h of the chest CT.",
+    "exclusion_criteria": "Excluded if they had received a chest-related intervention for treatment of a clinically evident thoracic injury prior to imaging, or based on outside, unavailable imaging.",
+    "age_mean_sd": "NR",
+    "age_range": "NR",
+    "male_n_percent": "141 (60.0%)",
+    "female_n_percent": "94 (40.0%)"
+  },
+  "diagnostic_test": {
+    "index_test": "Chest CT",
+    "reference_standard": "Chest radiography (chest radiograph) (study assessed impact of chest CT compared with chest radiography; no gold standard explicitly stated)"
+  },
+  "outcomes": {
+    "true_positive": "NR",
+    "false_positive": "NR",
+    "true_negative": "NR",
+    "false_negative": "NR",
+    "sensitivity_percent": "NR",
+    "specificity_percent": "NR",
+    "ppv_percent": "NR",
+    "npv_percent": "NR"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "article_information": {
+    "title": "Infantile Chronic Subdural Hematoma with Local Protrusion of the Skull in a Case of Osteogenesis Imperfecta",
+    "authors": "Kazuhiko Tokoro, Fumoto Nakajima, Akira Yamataki",
+    "year": "1988",
+    "journal": "Neurosurgery"
+  },
+  "study_information": {
+    "study_type": "Case report",
+    "setting": "Odawara Municipal Hospital",
+    "country": "Japan",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "NR",
+    "age_range": "Birth (39 weeks gestation); followed to 2 years of age",
+    "male_n_percent": "0 (0%)",
+    "female_n_percent": "1 (100%)",
+    "genotypes": "NR",
+    "oi_classification_types": "Osteogenesis imperfecta tarda (Type I)"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Skull fracture (left parietal bone); fractures and bowing of both femurs (occurred postoperatively on Day 22, apparently without trauma)",
+      "number": "3 (left parietal skull fracture + bilateral femur fractures)",
+      "location": "Left parietal bone (skull); both femurs",
+      "age_at_occurrence": "Skull fracture: at birth; bilateral femur fractures: Day 22 of life",
+      "mechanism": "Skull fracture: birth trauma (normal vaginal delivery); femur fractures: apparently without trauma"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Acute subdural hematoma progressing to chronic subdural hematoma with local protrusion of overlying skull; cephalhematoma",
+      "number": "1 subdural hematoma + 1 cephalhematoma",
+      "location": "Left parietal region (subdural and cephalhematoma)",
+      "age_at_occurrence": "Day 1 (acute SDH at birth); progressed to chronic SDH by Day 14; cephalhematoma noted at birth",
+      "mechanism": "Birth trauma: rupture of bridging veins during normal molding at vaginal delivery"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "article_information": {
+    "title": "Subdural Hematoma as Clinical Presentation of Osteogenesis Imperfecta",
+    "authors": "Anja Groninger, Jörg Schaper, Martina Messing-Juenger, Ertan Mayatepek, Thorsten Rosenbaum",
+    "year": "2005",
+    "journal": "Pediatr Neurol"
+  },
+  "study_information": {
+    "study_type": "Case Report",
+    "setting": "University Hospital",
+    "country": "Germany",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "11 months",
+    "age_range": "11 months",
+    "male_n_percent": "0 ( 0% )",
+    "female_n_percent": "1 ( 100% )",
+    "genotypes": "NR",
+    "oi_classification_types": "Type I"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Wormian bones",
+      "number": "NR",
+      "location": "Skull",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Chronic Subdural Hematoma",
+      "number": "2 (Bilateral)",
+      "location": "Intracranial",
+      "age_at_occurrence": "11 months",
+      "mechanism": "Nontraumatic / Spontaneous"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }

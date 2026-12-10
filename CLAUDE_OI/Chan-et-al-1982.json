@@ -1,0 +1,48 @@
+{
+  "article_information": {
+    "title": "Ocular Findings in Osteogenesis Imperfecta Congenita",
+    "authors": "Chi Chao Chan, W. Richard Green, Zenaida C. de la Cruz, Argye Hillis",
+    "year": "1982",
+    "journal": "Archives of Ophthalmology"
+  },
+  "study_information": {
+    "study_type": "Case series (histopathologic study)",
+    "setting": "Eye Pathology Laboratory, Wilmer Ophthalmological Institute, The Johns Hopkins Medical Institutions",
+    "country": "United States",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "4",
+    "age_mean_sd": "NR",
+    "age_range": "Stillborn (33-37 weeks gestation) to 1 day of life",
+    "male_n_percent": "4 (100%)",
+    "female_n_percent": "0 (0%)",
+    "genotypes": "NR",
+    "oi_classification_types": "Osteogenesis imperfecta congenita (all 4 cases)"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Innumerable fractures (especially long bones); rib fractures with callus formation; in utero fractures; extremity fractures",
+      "number": "Innumerable/numerous across all 4 cases",
+      "location": "Case 1: long bones; Case 2: long bones and ribs; Case 3: numerous in utero fractures; Case 4: ribs and extremities",
+      "age_at_occurrence": "In utero / at birth (all cases stillborn or died within 1 day)",
+      "mechanism": "In utero / congenital"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Subdural, epidural, and subarachnoid hemorrhages (Case 2); intrathecal and subarachnoid hemorrhages (Case 3)",
+      "number": "2 patients affected (Cases 2 and 3)",
+      "location": "Case 2: subdural, epidural, and subarachnoid; Case 3: intrathecal and subarachnoid",
+      "age_at_occurrence": "At birth (stillborn or died within 1 day)",
+      "mechanism": "NR (Case 2 born by cesarean section after footling breech presentation)"
+    },
+    "retinal_hemorrhage": {
+      "presence": "Yes",
+      "type": "Focal retinal hemorrhages involving the inner layers",
+      "number": "1 patient affected (Case 3, right eye only)",
+      "location": "Right eye, inner retinal layers (Case 3)",
+      "age_at_occurrence": "At birth (stillborn, full-term)",
+      "mechanism": "NR"
+    }
+}

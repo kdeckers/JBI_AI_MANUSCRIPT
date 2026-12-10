@@ -1,0 +1,37 @@
+{
+  "article_information": {
+    "title": "Preliminary Experience With Focused Abdominal Sonography for Trauma (FAST) in Children: Is It Useful?",
+    "authors": "K.H. Mutabagani, B.D. Coley, N. Zumberge, D.W. McCarthy, G.E. Besner, D.A. Caniano, D.R. Cooney",
+    "year": "1999",
+    "journal": "Journal of Pediatric Surgery"
+  },
+  "study_information": {
+    "study_type": "Prospective",
+    "setting": "Single center, Level I pediatric trauma center (Children's Hospital, Columbus, OH)",
+    "country": "USA",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "46",
+    "inclusion_criteria": "Hemodynamically stable children evaluated by the trauma team who were to undergo an abdominal CT for suspected intraabdominal injury",
+    "exclusion_criteria": "NR",
+    "age_mean_sd": "8 years (SD NR)",
+    "age_range": "15 months to 18 years",
+    "male_n_percent": "29 (63.0%)",
+    "female_n_percent": "17 (37.0%)"
+  },
+  "diagnostic_test": {
+    "index_test": "FAST (focused abdominal sonography for trauma, real-time sonography at four sites)",
+    "reference_standard": "CT (abdominal CT with IV contrast only)"
+  },
+  "outcomes": {
+    "true_positive": "4",
+    "false_positive": "0",
+    "true_negative": "33",
+    "false_negative": "9",
+    "sensitivity_percent": "30",
+    "specificity_percent": "100",
+    "ppv_percent": "NR",
+    "npv_percent": "NR"
+  }
+}

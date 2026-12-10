@@ -1,0 +1,37 @@
+{
+  "article_information": {
+    "title": "Chest x-ray vs. computed tomography of the chest in pediatric blunt trauma",
+    "authors": "Irma T. Ugalde; Samuel Prater; Marylou Cardenas-Turanzas; Nipa Sanghani; Donna Mendez; John Peacock; Grace Guvernator; Christine Koerner; Myron Allukian III",
+    "year": "2021",
+    "journal": "Journal of Pediatric Surgery"
+  },
+  "study_information": {
+    "study_type": "Retrospective study",
+    "setting": "Single center (Children's Memorial Hermann Hospital, pediatric Level I trauma center, Houston, TX)",
+    "country": "United States",
+    "inclusion_period": "2009–2015"
+  },
+  "population": {
+    "total_patients": "1235",
+    "inclusion_criteria": "Children less than 18 years old treated at Children's Memorial Hermann Hospital who received both a chest x-ray (CXR) and chest CT (CCT) (CXR obtained before CCT).",
+    "exclusion_criteria": "Patients who only had CCT without CXR; patients who had CXR after CCT; penetrating injury; injuries greater than 24 hours.",
+    "age_mean_sd": "10.79 (SD 5.36)",
+    "age_range": "NR",
+    "male_n_percent": "743 (60.16%)",
+    "female_n_percent": "492 (39.84%)"
+  },
+  "diagnostic_test": {
+    "index_test": "Chest x-ray (CXR)",
+    "reference_standard": "Chest computed tomography (CCT) (gold standard)"
+  },
+  "outcomes": {
+    "true_positive": "496",
+    "false_positive": "37",
+    "true_negative": "341",
+    "false_negative": "361",
+    "sensitivity_percent": "57.9",
+    "specificity_percent": "90.2",
+    "ppv_percent": "93.1",
+    "npv_percent": "48.6"
+  }
+}

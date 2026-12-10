@@ -1,0 +1,47 @@
+{
+    "article_information": {
+      "title": "Arachnoid cyst and chronic subdural haematoma in a child with osteogenesis imperfecta type III resulting from the substitution of glycine 1006 by alanine in the pro \u03b12(I) chain of type I procollagen",
+      "authors": "W G Cole, T P Lam",
+      "year": "1996",
+      "journal": "Journal of Medical Genetics"
+    },
+    "study_information": {
+      "study_type": "Case report",
+      "setting": "Single center, The Hospital for Sick Children",
+      "country": "Canada",
+      "inclusion_period": "NR (single case)"
+    },
+    "population": {
+      "total_patients": "1",
+      "age_mean_sd": "NR",
+      "age_range": "Birth to 3 years (follow-up)",
+      "male_n_percent": "1 (100%)",
+      "female_n_percent": "0 (0%)",
+      "genotypes": "COL1A2 - Gly1006Ala substitution (exon 49)",
+      "oi_classification_types": "Type III"
+    },
+    "outcomes": {
+      "fractures": {
+        "presence": "Yes",
+        "type": "Multiple fresh and healing fractures",
+        "number": "Multiple",
+        "location": "Long bones of limbs (femora, tibiae, forearm), metaphyses",
+        "age_at_occurrence": "At birth and throughout infancy",
+        "mechanism": "Normal handling"
+      },
+      "hematomas": {
+        "presence": "Yes",
+        "type": "Bilateral chronic subdural haematoma; arachnoid cyst",
+        "number": "2 subdural haematomas + 1 arachnoid cyst",
+        "location": "Bilateral subdural; right Sylvian fissure (arachnoid cyst)",
+        "age_at_occurrence": "3-4.5 months",
+        "mechanism": "Likely perinatal skull trauma"
+      },
+      "retinal_hemorrhage": {
+        "presence": "NR",
+        "type": "NR",
+        "number": "NR",
+        "location": "NR",
+        "age_at_occurrence": "NR",
+        "mechanism": "NR"
+      }

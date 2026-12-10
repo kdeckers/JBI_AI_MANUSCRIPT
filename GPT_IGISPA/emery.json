@@ -1,0 +1,62 @@
+{
+"article_information": {
+"title": "Absent Peritoneal Fluid on Screening Trauma Ultrasonography in Children: A Prospective Comparison With Computed Tomography ",
+​
+"authors": "Kathleen H. Emery; Constance M. McAneney; John M. Racadio; Neil D. Johnson; Darryl K. Evora; Victor F. Garcia ",
+​
+"year": "2001 ",
+​
+"journal": "Journal of Pediatric Surgery "
+​
+},
+"study_information": {
+"study_type": "Prospective study with blinded interpretation of sonography and CT ",
+​
+"setting": "Regional level 1 pediatric trauma center (Children’s Hospital Medical Center, Cincinnati, Ohio) ",
+​
+"country": "United States ",
+​
+"inclusion_period": "February 1, 1997 to June 30, 1998 "
+​
+},
+"population": {
+"total_patients": "160 ",
+​
+"inclusion_criteria": "Hemodynamically stable pediatric blunt trauma victims referred for abdominal CT who also underwent rapid screening abdominal sonography for free fluid (study group: children undergoing both abdominal CT and abdominal sonography) ",
+​
+"exclusion_criteria": "NR ",
+​
+"age_mean_sd": "Mean 9 years 5 months (SD NR) ",
+​
+"age_range": "1 month to 18 years ",
+​
+"male_n_percent": "95 (NR%) ",
+​
+"female_n_percent": "65 (NR%) "
+​
+},
+"diagnostic_test": {
+"index_test": "Rapid screening abdominal sonography focused to identify free intraperitoneal fluid (no specific epigastric or pericardial view obtained) ",
+​
+"reference_standard": "Abdominal and pelvic CT using intravenous contrast; CT used as gold standard "
+​
+},
+"outcomes": {
+"true_positive": "20 ",
+​
+"false_positive": "14 ",
+​
+"true_negative": "102 ",
+​
+"false_negative": "24 ",
+​
+"sensitivity_percent": "45% ",
+​
+"specificity_percent": "88% ",
+​
+"ppv_percent": "59% ",
+​
+"npv_percent": "81% "
+​
+}
+}

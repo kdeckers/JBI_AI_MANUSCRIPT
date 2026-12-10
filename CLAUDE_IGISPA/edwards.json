@@ -1,0 +1,39 @@
+{
+  "article_information": {
+    "title": "Renal ultrasound to evaluate for blunt renal trauma in children: A retrospective comparison to contrast enhanced CT imaging",
+    "authors": "Angelena Edwards, Matthew Hammer, Maddy Artunduaga, Craig Peters, Micah Jacobs, Bruce Schlomer",
+    "year": "2020",
+    "journal": "Journal of Pediatric Urology"
+  },
+  "study_information": {
+    "study_type": "Retrospective blinded comparison to gold standard diagnostic test study",
+    "setting": "Single center (Children's Health Medical Center Dallas)",
+    "country": "USA",
+    "inclusion_period": "January 1, 2011 to February 1, 2019"
+  },
+  "population": {
+    "total_patients": "76 (152 renal units)",
+    "inclusion_criteria": "Children <18 years evaluated for blunt abdominal trauma who had CT scan and interpretable renal ultrasound images obtained prior to or within two weeks of initial CT",
+    "exclusion_criteria": "Uninterpretable ultrasounds with limited or no views of the kidneys",
+    "age_mean_sd": "Median 9.4 years (IQR 6.1–13.5) [mean ± SD NR]",
+    "age_range": "NR",
+    "male_n_percent": "46 (61%)",
+    "female_n_percent": "30 (39%)"
+  },
+  "diagnostic_test": {
+    "index_test": "Renal ultrasound (reviewed by 4 blinded reviewers: 2 pediatric urologists and 2 pediatric radiologists)",
+    "reference_standard": "Contrast-enhanced CT scan"
+  },
+  "outcomes_all_renal_trauma": {
+    "reviewer_1": { "sensitivity": "80%", "specificity": "95%", "NPV": "96%", "PPV": "77%", "ROC_AUC": "0.88" },
+    "reviewer_2": { "sensitivity": "80%", "specificity": "98%", "NPV": "96%", "PPV": "91%", "ROC_AUC": "0.89" },
+    "reviewer_3": { "sensitivity": "64%", "specificity": "94%", "NPV": "93%", "PPV": "67%", "ROC_AUC": "0.79" },
+    "reviewer_4": { "sensitivity": "84%", "specificity": "94%", "NPV": "97%", "PPV": "72%", "ROC_AUC": "0.89" }
+  },
+  "outcomes_grade_III_V_renal_trauma": {
+    "reviewer_1": { "sensitivity": "100%", "specificity": "95%", "NPV": "100%", "PPV": "73%", "ROC_AUC": "0.97" },
+    "reviewer_2": { "sensitivity": "100%", "specificity": "98%", "NPV": "100%", "PPV": "86%", "ROC_AUC": "0.99" },
+    "reviewer_3": { "sensitivity": "79%", "specificity": "93%", "NPV": "97%", "PPV": "63%", "ROC_AUC": "0.86" },
+    "reviewer_4": { "sensitivity": "100%", "specificity": "92%", "NPV": "100%", "PPV": "66%", "ROC_AUC": "0.96" }
+  }
+}

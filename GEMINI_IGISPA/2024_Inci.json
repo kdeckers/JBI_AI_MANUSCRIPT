@@ -1,0 +1,37 @@
+{
+    "article_information": {
+        "title": "The Efficiency of focused assessment with sonography for trauma in pediatric patients with blunt torso trauma",
+        "authors": "Inci O, Altunci YA, Can O, Akarca FK, Ersel M",
+        "year": "2024",
+        "journal": "Journal of Emergencies, Trauma, and Shock"
+    },
+    "study_information": {
+        "study_type": "Retrospective observational",
+        "setting": "Batman Education and Research Hospital",
+        "country": "Turkey",
+        "inclusion_period": "January 2013 - October 2016"
+    },
+    "population": {
+        "total_patients": "255",
+        "inclusion_criteria": "Pediatric patients (<19 years) admitted to ED with blunt torso trauma",
+        "exclusion_criteria": "NR",
+        "age_mean_sd": "Median 8",
+        "age_range": "1-17",
+        "male_n_percent": "172 (67.5%)",
+        "female_n_percent": "83 (32.5%)"
+    },
+    "diagnostic_test": {
+        "index_test": "FAST",
+        "reference_standard": "CT"
+    },
+    "outcomes": {
+        "true_positive": "NR",
+        "false_positive": "NR",
+        "true_negative": "NR",
+        "false_negative": "NR",
+        "sensitivity_percent": "20.3",
+        "specificity_percent": "87.0",
+        "ppv_percent": "53.6",
+        "npv_percent": "59.8"
+    }
+}

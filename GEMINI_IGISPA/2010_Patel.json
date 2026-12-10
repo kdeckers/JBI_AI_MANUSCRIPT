@@ -1,0 +1,37 @@
+{
+    "article_information": {
+        "title": "Pediatric chest CT after trauma: impact on surgical and clinical management",
+        "authors": "Patel RP, Hernanz-Schulman M, Hilmes MA, Yu C, Ray J, Kan JH",
+        "year": "2010",
+        "journal": "Pediatric Radiology"
+    },
+    "study_information": {
+        "study_type": "Retrospective",
+        "setting": "Vanderbilt Children's Hospital",
+        "country": "USA",
+        "inclusion_period": "NR"
+    },
+    "population": {
+        "total_patients": "235",
+        "inclusion_criteria": "Consecutive pediatric trauma patients who had both chest CT and radiography",
+        "exclusion_criteria": "NR",
+        "age_mean_sd": "NR",
+        "age_range": "NR",
+        "male_n_percent": "NR",
+        "female_n_percent": "NR"
+    },
+    "diagnostic_test": {
+        "index_test": "Chest radiography",
+        "reference_standard": "CT"
+    },
+    "outcomes": {
+        "true_positive": "82",
+        "false_positive": "8",
+        "true_negative": "76",
+        "false_negative": "69",
+        "sensitivity_percent": "NR",
+        "specificity_percent": "NR",
+        "ppv_percent": "NR",
+        "npv_percent": "NR"
+    }
+}

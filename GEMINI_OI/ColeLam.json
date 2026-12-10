@@ -1,0 +1,47 @@
+{
+  "article_information": {
+    "title": "Arachnoid cyst and chronic subdural haematoma in a child with osteogenesis imperfecta type III...",
+    "authors": "W G Cole, T P Lam",
+    "year": "1996",
+    "journal": "J Med Genet"
+  },
+  "study_information": {
+    "study_type": "Case Report",
+    "setting": "Hospital",
+    "country": "Canada",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "6 months (report)",
+    "age_range": "Birth to 3 years",
+    "male_n_percent": "1 ( 100% )",
+    "female_n_percent": "0 ( 0% )",
+    "genotypes": "COL1A2 (Gly1006Ala)",
+    "oi_classification_types": "Type III"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Long bone fractures",
+      "number": "Multiple",
+      "location": "Femora, tibiae, forearm",
+      "age_at_occurrence": "Perinatal / Infancy",
+      "mechanism": "Normal handling / Minor"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Chronic Subdural Hematoma",
+      "number": "2 (Bilateral)",
+      "location": "Intracranial",
+      "age_at_occurrence": "3-4.5 months",
+      "mechanism": "Perinatal skull trauma (probable)"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }

@@ -1,0 +1,47 @@
+{
+    "article_information": {
+      "title": "Osteogenesis Imperfecta Type III With Intracranial Hemorrhage and Brachydactyly Associated With Mutations in Exon 49 of COL1A2",
+      "authors": "Eissa Faqeih, Peter Roughley, Francis H. Glorieux, Frank Rauch",
+      "year": "2009",
+      "journal": "American Journal of Medical Genetics Part A"
+    },
+    "study_information": {
+      "study_type": "Case series (clinical report)",
+      "setting": "Single center, Shriners Hospital for Children",
+      "country": "Canada",
+      "inclusion_period": "Past 5 years (approximately 2004-2008)"
+    },
+    "population": {
+      "total_patients": "3",
+      "age_mean_sd": "NR",
+      "age_range": "7-17 years at last follow-up",
+      "male_n_percent": "1 (33%)",
+      "female_n_percent": "2 (67%)",
+      "genotypes": "COL1A2 exon 49 mutations: Gly1090Asp, Gly1096Ala, Gly1099Arg",
+      "oi_classification_types": "Type III (all 3 patients)"
+    },
+    "outcomes": {
+      "fractures": {
+        "presence": "Yes",
+        "type": "Multiple fractures of long bones and ribs; deformities of extremities",
+        "number": ">30 in 1 year (Patient 1); multiple at birth (all patients)",
+        "location": "Long bones, ribs, upper and lower extremities",
+        "age_at_occurrence": "At birth and throughout childhood",
+        "mechanism": "Minimal trauma/spontaneous"
+      },
+      "hematomas": {
+        "presence": "Yes",
+        "type": "Subdural hematoma (2 patients); epidural hematoma (1 patient); arachnoid cyst with bilateral subdural hematoma (1 patient)",
+        "number": "3 events in 3 patients",
+        "location": "Left parietal (Patient 1); bilateral subdural with right arachnoid cyst (Patient 2); epidural (Patient 3)",
+        "age_at_occurrence": "15 years, 4 months, 6.5 years",
+        "mechanism": "Nontraumatic (Patients 1, 2); fall from wheelchair (Patient 3)"
+      },
+      "retinal_hemorrhage": {
+        "presence": "NR",
+        "type": "NR",
+        "number": "NR",
+        "location": "NR",
+        "age_at_occurrence": "NR",
+        "mechanism": "NR"
+      }

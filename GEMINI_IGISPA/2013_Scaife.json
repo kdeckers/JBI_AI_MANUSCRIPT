@@ -1,0 +1,37 @@
+{
+    "article_information": {
+        "title": "The role of focused abdominal sonography for trauma (FAST) in pediatric trauma evaluation",
+        "authors": "Scaife ER, Rollins MD, Barnhart DC, Downey EC, Black RE, Meyers RL, Stevens MH, Gordon S, Prince JS, Battaglia D, Fenton SJ, Plumb J, Metzger RR",
+        "year": "2013",
+        "journal": "Journal of Pediatric Surgery"
+    },
+    "study_information": {
+        "study_type": "Prospective",
+        "setting": "Level 1 pediatric trauma center (Primary Children's Medical Center, Utah)",
+        "country": "USA",
+        "inclusion_period": "10/2/09 to 7/31/11"
+    },
+    "population": {
+        "total_patients": "88",
+        "inclusion_criteria": "Children 0-17 years requiring trauma team activation, no prior imaging",
+        "exclusion_criteria": "Patients with abdominal imaging from referring hospital, penetrating/open wounds",
+        "age_mean_sd": "Median 7 years",
+        "age_range": "IQR 2-12",
+        "male_n_percent": "NR",
+        "female_n_percent": "NR"
+    },
+    "diagnostic_test": {
+        "index_test": "FAST",
+        "reference_standard": "CT"
+    },
+    "outcomes": {
+        "true_positive": "NR",
+        "false_positive": "NR",
+        "true_negative": "NR",
+        "false_negative": "NR",
+        "sensitivity_percent": "50",
+        "specificity_percent": "85",
+        "ppv_percent": "53.8",
+        "npv_percent": "87.9"
+    }
+}

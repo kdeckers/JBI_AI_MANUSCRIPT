@@ -1,0 +1,47 @@
+{
+    "article_information": {
+      "title": "Spontaneous bilateral chronic subdural haematoma in an 8-month-old male with osteogenesis imperfecta: A case report",
+      "authors": "Ubong U. Ekpene, Enono E. Uduehe, Imoh Isobara, Ned Ndafia",
+      "year": "2025",
+      "journal": "Ibom Medical Journal"
+    },
+    "study_information": {
+      "study_type": "Case report",
+      "setting": "University of Uyo Teaching Hospital",
+      "country": "Nigeria",
+      "inclusion_period": "NR (single case)"
+    },
+    "population": {
+      "total_patients": "1",
+      "age_mean_sd": "NR",
+      "age_range": "8 months",
+      "male_n_percent": "1 (100%)",
+      "female_n_percent": "0 (0%)",
+      "genotypes": "NR (clinical and radiological diagnosis)",
+      "oi_classification_types": "NR (not explicitly classified but has blue sclerae)"
+    },
+    "outcomes": {
+      "fractures": {
+        "presence": "Yes",
+        "type": "Healed long bone fractures",
+        "number": "2",
+        "location": "Left humerus, right femur",
+        "age_at_occurrence": "Prior to 5 months of age (healed by 8 months)",
+        "mechanism": "Spontaneous (while being bathed by mother)"
+      },
+      "hematomas": {
+        "presence": "Yes",
+        "type": "Bilateral chronic subdural hematoma",
+        "number": "1 (bilateral)",
+        "location": "Bilateral frontoparietal",
+        "age_at_occurrence": "8 months",
+        "mechanism": "Spontaneous (no history of head trauma)"
+      },
+      "retinal_hemorrhage": {
+        "presence": "NR",
+        "type": "NR",
+        "number": "NR",
+        "location": "NR",
+        "age_at_occurrence": "NR",
+        "mechanism": "NR"
+      }

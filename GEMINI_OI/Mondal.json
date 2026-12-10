@@ -1,0 +1,47 @@
+{
+  "article_information": {
+    "title": "Osteogenesis Imperfecta with Bleeding Diathesis",
+    "authors": "Rakesh K. Mondal, Umang Mann, Mamta Sharma",
+    "year": "2003",
+    "journal": "Indian J Pediatr"
+  },
+  "study_information": {
+    "study_type": "Case Report",
+    "setting": "Hospital",
+    "country": "India",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "10 years",
+    "age_range": "10 years",
+    "male_n_percent": "1 ( 100% )",
+    "female_n_percent": "0 ( 0% )",
+    "genotypes": "NR",
+    "oi_classification_types": "Type IB"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Long bone fractures",
+      "number": "Multiple",
+      "location": "Femur, clavicle, radius",
+      "age_at_occurrence": "3-9 years",
+      "mechanism": "NR"
+    },
+    "hematomas": {
+      "presence": "No",
+      "type": "NR",
+      "number": "0",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }

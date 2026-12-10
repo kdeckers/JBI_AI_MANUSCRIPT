@@ -1,0 +1,37 @@
+{
+    "article_information": {
+        "title": "Abdominal Sonography in Examination of Children with Blunt Abdominal Trauma",
+        "authors": "Benya EC, Lim-Dunham JE, Landrum O, Statter M",
+        "year": "2000",
+        "journal": "AJR American Journal of Roentgenology"
+    },
+    "study_information": {
+        "study_type": "Prospective",
+        "setting": "Children's Memorial Hospital / Univ of Chicago",
+        "country": "USA",
+        "inclusion_period": "NR"
+    },
+    "population": {
+        "total_patients": "51",
+        "inclusion_criteria": "Consecutive children with blunt abdominal trauma requiring abdominal CT",
+        "exclusion_criteria": "NR",
+        "age_mean_sd": "NR",
+        "age_range": "NR",
+        "male_n_percent": "NR",
+        "female_n_percent": "NR"
+    },
+    "diagnostic_test": {
+        "index_test": "Abdominal Sonography",
+        "reference_standard": "CT"
+    },
+    "outcomes": {
+        "true_positive": "NR",
+        "false_positive": "NR",
+        "true_negative": "NR",
+        "false_negative": "NR",
+        "sensitivity_percent": "64.7",
+        "specificity_percent": "79.4",
+        "ppv_percent": "NR",
+        "npv_percent": "81.8"
+    }
+}

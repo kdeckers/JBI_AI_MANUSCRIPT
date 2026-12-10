@@ -1,0 +1,47 @@
+{
+    "article_information": {
+      "title": "Osteogenesis Imperfecta: Multidisciplinary and Goal-Centered Care",
+      "authors": "Bryston Chang, Sarah Keating, Michel Mikhael, Jina Lim",
+      "year": "2022",
+      "journal": "AJP Reports"
+    },
+    "study_information": {
+      "study_type": "Case report",
+      "setting": "NICU, Children's Hospital of Orange County",
+      "country": "USA",
+      "inclusion_period": "NR (single case)"
+    },
+    "population": {
+      "total_patients": "1",
+      "age_mean_sd": "NR",
+      "age_range": "Preterm female, 35-week gestation",
+      "male_n_percent": "0 (0%)",
+      "female_n_percent": "1 (100%)",
+      "genotypes": "COL1A2 pathogenic variant",
+      "oi_classification_types": "Type III (progressively deforming OI)"
+    },
+    "outcomes": {
+      "fractures": {
+        "presence": "Yes",
+        "type": "Innumerable bilateral fractures throughout entire skeletal system; bowing deformities",
+        "number": "Innumerable",
+        "location": "Bilateral femurs, tibia, fibula, ribs, clavicles",
+        "age_at_occurrence": "At birth/in utero",
+        "mechanism": "Congenital skeletal dysplasia"
+      },
+      "hematomas": {
+        "presence": "Yes",
+        "type": "Germinal matrix hemorrhage; white matter injury/hemorrhage",
+        "number": "2 (left germinal matrix hemorrhage; right parietal occipital white matter focus)",
+        "location": "Intracranial - left germinal matrix, right parietal occipital white matter",
+        "age_at_occurrence": "Postnatal (detected on cranial ultrasound)",
+        "mechanism": "NR"
+      },
+      "retinal_hemorrhage": {
+        "presence": "NR",
+        "type": "NR",
+        "number": "NR",
+        "location": "NR",
+        "age_at_occurrence": "NR",
+        "mechanism": "NR"
+      }

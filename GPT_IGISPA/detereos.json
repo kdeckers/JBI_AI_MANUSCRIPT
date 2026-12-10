@@ -1,0 +1,37 @@
+{
+  "article_information": {
+    "title": "Role of Contrast Enhanced Ultrasound (CEUS) in the Paediatric Population with Blunt Abdominal Trauma: A Prospective Study from a Single Center Experience for Paediatric Blunt Abdominal Trauma",
+    "authors": "S. P. Deftereos; S. Foutzitzis; K. Skarentzos; M. Aggelidou; P. Oikonomou; K. Kambouri",
+    "year": "2022",
+    "journal": "Maedica - a Journal of Clinical Medicine"
+  },
+  "study_information": {
+    "study_type": "Prospective study (single center experience)",
+    "setting": "Single center (Emergency Department of University Hospital of Alexandroupolis, Democritus University of Thrace)",
+    "country": "Greece",
+    "inclusion_period": "January 2012–January 2020"
+  },
+  "population": {
+    "total_patients": "27",
+    "inclusion_criteria": "Children up to 14 years old admitted for referred blunt abdominal trauma (BAT) with positive clinical, laboratory and/or US findings (more severe injuries).",
+    "exclusion_criteria": "NR",
+    "age_mean_sd": "10.93 ± 2.9 years",
+    "age_range": "4–14 years",
+    "male_n_percent": "17 (63%)",
+    "female_n_percent": "10 (37%)"
+  },
+  "diagnostic_test": {
+    "index_test": "Contrast-enhanced ultrasonography (CEUS)",
+    "reference_standard": "Contrast-enhanced computed tomography (CECT) (gold standard)"
+  },
+  "outcomes": {
+    "true_positive": "NR",
+    "false_positive": "NR",
+    "true_negative": "NR",
+    "false_negative": "NR",
+    "sensitivity_percent": "NR",
+    "specificity_percent": "NR",
+    "ppv_percent": "NR",
+    "npv_percent": "NR"
+  }
+}

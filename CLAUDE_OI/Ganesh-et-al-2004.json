@@ -1,0 +1,49 @@
+{
+  "article_information": {
+    "title": "Retinal Hemorrhages in Type I Osteogenesis Imperfecta after Minor Trauma",
+    "authors": "Anuradha Ganesh, Carole Jenny, Jennifer Geyer, Michelle Shouldice, Alex V. Levin",
+    "year": "2004",
+    "journal": "Ophthalmology"
+  },
+  "study_information": {
+    "study_type": "Observational case series",
+    "setting": "Multicenter (The Hospital for Sick Children, Toronto, Canada; St. Joseph's Hospital Child Abuse Assessment Center, Mesa, Arizona; Hasbro Children's Hospital, Rhode Island)",
+    "country": "Canada / United States",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "3",
+    "age_mean_sd": "NR",
+    "age_range": "7 months to 18 months",
+    "male_n_percent": "2 (67%)",
+    "female_n_percent": "1 (33%)",
+    "genotypes": "Patient 1: COL1A1 (hemizygous pathogenic mutation); Patients 2 and 3: NR (clinical/radiologic diagnosis)",
+    "oi_classification_types": "Type I (all 3 patients)"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Patient 1: healing nondisplaced oblique fracture of distal left tibia and each ulna, prior femoral and tibial stress fractures; Patient 2: healed left posterior rib and femur fractures; Patient 3: NR specific fractures at time of event",
+      "number": "Multiple across patients",
+      "location": "Patient 1: distal left tibia, each ulna, femora, tibiae; Patient 2: left posterior rib, femur; Patient 3: NR",
+      "age_at_occurrence": "Patient 1: prior to 18 months; Patient 2: prior to 7 months; Patient 3: NR",
+      "mechanism": "OI-related bone fragility; Patient 2: parietal skull fracture from fall from bed"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Subdural hematoma in all 3 patients; Patient 2 also had bilateral chronic subdural effusions",
+      "number": "3 patients affected",
+      "location": "Patient 1: acute left subdural hematoma; Patient 2: small acute subdural hemorrhage underlying parietal skull fracture + bilateral chronic subdural effusions; Patient 3: small acute subdural hematoma over convexities and falx",
+      "age_at_occurrence": "Patient 1: 18 months; Patient 2: 7 months; Patient 3: 12 months",
+      "mechanism": "Patient 1: fall from bed onto hardwood floor; Patient 2: fall from bed; Patient 3: fell down 4 steps from standing position"
+    },
+    "retinal_hemorrhage": {
+      "presence": "Yes",
+      "type": "Patient 1: multiple large flame-shaped, dot blot, and preretinal hemorrhages (right eye), scattered punctate intraretinal hemorrhages (left eye); Patient 2: vitreous and intraretinal hemorrhages (right eye), mild vitreous hemorrhage (left eye); Patient 3: small bilateral scattered intraretinal hemorrhages over posterior pole",
+      "number": "3 patients affected",
+      "location": "Patient 1: peripapillary area and posterior pole (right eye), macula (left eye); Patient 2: bilateral (vitreous and retinal); Patient 3: bilateral posterior pole",
+      "age_at_occurrence": "Patient 1: 18 months; Patient 2: 7 months; Patient 3: 12 months",
+      "mechanism": "Patient 1: fall from bed; Patient 2: fall from bed; Patient 3: fell down 4 steps"
+    }
+  }
+}

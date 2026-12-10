@@ -1,0 +1,48 @@
+{
+  "article_information": {
+    "title": "Bilateral giant retinal tears in Osteogenesis Imperfecta",
+    "authors": "Paolo Scollo, Martin Paul Snead, Allan James Richards, Rebecca Pollitt, Catherine DeVile",
+    "year": "2018",
+    "journal": "BMC Medical Genetics"
+  },
+  "study_information": {
+    "study_type": "Case Report",
+    "setting": "University Hospital",
+    "country": "UK",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "Child",
+    "age_range": "Child",
+    "male_n_percent": "NR",
+    "female_n_percent": "NR",
+    "genotypes": "P3H1 (LEPRE1)",
+    "oi_classification_types": "Type VIII"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    },
+    "hematomas": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    },
+    "retinal_hemorrhage": {
+      "presence": "Yes",
+      "type": "Giant retinal tears (Not hemorrhage, but retinal injury)",
+      "number": "2 (Bilateral)",
+      "location": "Retina",
+      "age_at_occurrence": "Child",
+      "mechanism": "Spontaneous / PVD"
+    }
+  }

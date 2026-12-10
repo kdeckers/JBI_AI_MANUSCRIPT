@@ -1,0 +1,48 @@
+{
+  "article_information": {
+    "title": "The phenotypic features of osteogenesis imperfecta resulting from a mutation of the carboxyl-terminal proalpha1(I) propeptide that impairs the assembly of type I procollagen and formation of the extracellular matrix",
+    "authors": "W G Cole, C W Chow, J F Bateman, D O Sillence",
+    "year": "1996",
+    "journal": "Journal of Medical Genetics"
+  },
+  "study_information": {
+    "study_type": "Case report",
+    "setting": "The Hospital for Sick Children, Toronto / Royal Children's Hospital, Parkville, Australia",
+    "country": "Canada / Australia",
+    "inclusion_period": "NR"
+  },
+  "population": {
+    "total_patients": "1",
+    "age_mean_sd": "NR",
+    "age_range": "Born at 38 weeks gestation; died within hours of birth",
+    "male_n_percent": "NR",
+    "female_n_percent": "NR",
+    "genotypes": "COL1A1 (heterozygous substitution of tryptophan 94 by cysteine in the carboxyl-terminal propeptide of proalpha1(I) chains; exon 49)",
+    "oi_classification_types": "Type II (lethal perinatal OI)"
+  },
+  "outcomes": {
+    "fractures": {
+      "presence": "Yes",
+      "type": "Numerous fractures of limbs, skull, and ribs; fresh and healing fractures of all major long bones; healing nodules on all ribs; skull fractures with wormian bones",
+      "number": "Numerous",
+      "location": "Limbs (all major long bones), skull, ribs (especially posteriorly)",
+      "age_at_occurrence": "At birth",
+      "mechanism": "Congenital / perinatal"
+    },
+    "hematomas": {
+      "presence": "Yes",
+      "type": "Extensive subdural and subarachnoid haemorrhages",
+      "number": "NR (described as extensive)",
+      "location": "Subdural and subarachnoid",
+      "age_at_occurrence": "At birth",
+      "mechanism": "NR (born at 38 weeks gestation)"
+    },
+    "retinal_hemorrhage": {
+      "presence": "NR",
+      "type": "NR",
+      "number": "NR",
+      "location": "NR",
+      "age_at_occurrence": "NR",
+      "mechanism": "NR"
+    }
+}
